@@ -24,6 +24,8 @@
   -->
 </p>
 
+[![@jayvdb's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=jayvdb&theme=0)](https://git-wrapped.com/2026/jayvdb)
+
 Other analytics that show that the following is accurate:
 
 - https://ossinsight.io/analyze/jayvdb

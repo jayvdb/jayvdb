@@ -21,7 +21,7 @@
           Recently used languages
         </text>
         <text x="240" y="65" font-size="11" fill="#666666" text-anchor="middle">
-          estimation from 320.1 kB of code in 3398 edited files across 161 commits over last 19 days
+          estimation from 319.3 kB of code in 3367 edited files across 161 commits over last 20 days
         </text>
         <g transform="translate(10,79)">
           <svg class="bar" width="460" height="8" role="img" aria-label="Recently used languages distribution">
@@ -33,15 +33,15 @@
             </mask>
             <rect mask="url(#languages-bar-recent)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
             <g class="languages-recent">
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="0.00" y="0" width="311.97" height="8" fill="#f1e05a" data-language="JavaScript"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="311.97" y="0" width="61.87" height="8" fill="#3572A5" data-language="Python"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="373.84" y="0" width="47.38" height="8" fill="#7d9199" data-language="Open Policy Agent"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="421.22" y="0" width="12.31" height="8" fill="#ec915c" data-language="Zig"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="433.53" y="0" width="9.71" height="8" fill="#00B4AB" data-language="Dart"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="443.24" y="0" width="7.12" height="8" fill="#0298c3" data-language="Perl"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="450.36" y="0" width="6.68" height="8" fill="#89e051" data-language="Shell"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="457.04" y="0" width="1.77" height="8" fill="#384d54" data-language="Dockerfile"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="458.81" y="0" width="1.19" height="8" fill="#cccccc" data-language="Other"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="0.00" y="0" width="311.71" height="8" fill="#f1e05a" data-language="JavaScript"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="311.71" y="0" width="62.08" height="8" fill="#3572A5" data-language="Python"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="373.79" y="0" width="47.54" height="8" fill="#7d9199" data-language="Open Policy Agent"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="421.33" y="0" width="12.35" height="8" fill="#ec915c" data-language="Zig"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="433.68" y="0" width="9.74" height="8" fill="#00B4AB" data-language="Dart"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="443.43" y="0" width="7.14" height="8" fill="#0298c3" data-language="Perl"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="450.57" y="0" width="6.70" height="8" fill="#89e051" data-language="Shell"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="457.27" y="0" width="1.53" height="8" fill="#384d54" data-language="Dockerfile"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="458.80" y="0" width="1.20" height="8" fill="#cccccc" data-language="Other"/>
             </g>
           </svg>
         </g>

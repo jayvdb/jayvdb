@@ -15,7 +15,7 @@
           </svg>
         </g>
         <text x="37" y="22" font-size="16" fill="#0366d6">
-          21 Languages
+          22 Languages
         </text>
         <text x="240" y="48" font-size="14" fill="#0366d6" text-anchor="middle">
           Most used languages
@@ -30,42 +30,42 @@
             </mask>
             <rect mask="url(#languages-bar-most)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
             <g class="languages-progress">
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="0.00" y="0" width="133.17" height="8" fill="#e34c26" data-language="HTML"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="133.17" y="0" width="121.62" height="8" fill="#555555" data-language="C"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="254.79" y="0" width="112.80" height="8" fill="#3572A5" data-language="Python"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="367.59" y="0" width="60.51" height="8" fill="#4F5D95" data-language="PHP"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="428.11" y="0" width="11.21" height="8" fill="#dea584" data-language="Rust"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="439.32" y="0" width="8.16" height="8" fill="#b07219" data-language="Java"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="447.47" y="0" width="5.06" height="8" fill="#f1e05a" data-language="JavaScript"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="452.53" y="0" width="1.77" height="8" fill="#663399" data-language="CSS"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="454.30" y="0" width="5.70" height="8" fill="#cccccc" data-language="Other"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="0.00" y="0" width="136.46" height="8" fill="#555555" data-language="C"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="136.46" y="0" width="126.55" height="8" fill="#3572A5" data-language="Python"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="263.01" y="0" width="92.99" height="8" fill="#e34c26" data-language="HTML"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="356.01" y="0" width="67.89" height="8" fill="#4F5D95" data-language="PHP"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="423.90" y="0" width="12.58" height="8" fill="#dea584" data-language="Rust"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="436.48" y="0" width="9.15" height="8" fill="#b07219" data-language="Java"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="445.63" y="0" width="5.68" height="8" fill="#f1e05a" data-language="JavaScript"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="451.31" y="0" width="1.99" height="8" fill="#663399" data-language="CSS"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="453.29" y="0" width="6.71" height="8" fill="#cccccc" data-language="Other"/>
             </g>
           </svg>
         </g>
-        <g class="language details" data-language="HTML">
+        <g class="language details" data-language="C">
           <g transform="translate(8,78)">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+              <path fill="#555555" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+            </svg>
+          </g>
+          <text x="32" y="90" font-size="14" fill="#777777">
+            C
+          </text>
+          <text x="232" y="90" font-size="11" fill="#666666" text-anchor="end">
+            4.1 MB  29.7%
+          </text>
+        </g>
+        <g class="language details" data-language="HTML">
+          <g transform="translate(8,98)">
             <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
               <path fill="#e34c26" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
             </svg>
           </g>
-          <text x="32" y="90" font-size="14" fill="#777777">
+          <text x="32" y="110" font-size="14" fill="#777777">
             HTML
           </text>
-          <text x="232" y="90" font-size="11" fill="#666666" text-anchor="end">
-            4.5 MB  29.0%
-          </text>
-        </g>
-        <g class="language details" data-language="Python">
-          <g transform="translate(8,98)">
-            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-              <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-            </svg>
-          </g>
-          <text x="32" y="110" font-size="14" fill="#777777">
-            Python
-          </text>
           <text x="232" y="110" font-size="11" fill="#666666" text-anchor="end">
-            3.8 MB  24.5%
+            2.8 MB  20.2%
           </text>
         </g>
         <g class="language details" data-language="Rust">
@@ -78,7 +78,7 @@
             Rust
           </text>
           <text x="232" y="130" font-size="11" fill="#666666" text-anchor="end">
-            384.2 kB  2.4%
+            384.2 kB  2.7%
           </text>
         </g>
         <g class="language details" data-language="JavaScript">
@@ -91,7 +91,7 @@
             JavaScript
           </text>
           <text x="232" y="150" font-size="11" fill="#666666" text-anchor="end">
-            173.4 kB  1.1%
+            173.4 kB  1.2%
           </text>
         </g>
         <g class="language details" data-language="Other">
@@ -104,20 +104,20 @@
             Other
           </text>
           <text x="232" y="170" font-size="11" fill="#666666" text-anchor="end">
-            195.2 kB  1.2%
+            204.9 kB  1.5%
           </text>
         </g>
-        <g class="language details" data-language="C">
+        <g class="language details" data-language="Python">
           <g transform="translate(248,78)">
             <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-              <path fill="#555555" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+              <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
             </svg>
           </g>
           <text x="272" y="90" font-size="14" fill="#777777">
-            C
+            Python
           </text>
           <text x="472" y="90" font-size="11" fill="#666666" text-anchor="end">
-            4.1 MB  26.4%
+            3.8 MB  27.5%
           </text>
         </g>
         <g class="language details" data-language="PHP">
@@ -130,7 +130,7 @@
             PHP
           </text>
           <text x="472" y="110" font-size="11" fill="#666666" text-anchor="end">
-            2.0 MB  13.2%
+            2.0 MB  14.8%
           </text>
         </g>
         <g class="language details" data-language="Java">
@@ -143,7 +143,7 @@
             Java
           </text>
           <text x="472" y="130" font-size="11" fill="#666666" text-anchor="end">
-            279.6 kB  1.8%
+            279.6 kB  2.0%
           </text>
         </g>
         <g class="language details" data-language="CSS">

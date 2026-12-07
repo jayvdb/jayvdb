@@ -59,21 +59,33 @@ run = '''
 #!/usr/bin/env bash
 set -uo pipefail
 export GITHUB_TOKEN="${GITHUB_TOKEN:-$(gh auth token)}" GITHUB_ACTIONS=false
-mise run -C "$METRICS_GO" build >/dev/null
+mise run -C "$METRICS_GO" build >/dev/null || exit 1
 cli="$METRICS_GO/bin/metrics-cli"
 stems=("$@"); [ $# -eq 0 ] && stems=($(ls out/go/configs | sed 's/\.yaml$//'))
+rc=0
 for s in "${stems[@]}"; do
   start=$SECONDS
   if "$cli" --no-env --config "out/go/configs/$s.yaml" --dryrun --filename - \
-      > "out/go/$s" 2> "out/go/$s.log"; then st=ok; else st=FAIL; fi
+      > "out/go/$s" 2> "out/go/$s.log"; then st=ok; else st=FAIL; rc=1; fi
   printf '%-18s %-4s %4ss %8s bytes  warns=%s\n' "$s" "$st" $((SECONDS-start)) \
     "$(stat -c %s "out/go/$s")" "$(grep -c '"WARN"\|"ERROR"' "out/go/$s.log")"
 done
+exit $rc
 '''
 
 [tasks.go-png]
 description = "Rasterize out/go/*.svg to out/go/png/ for viewing"
-run = 'mkdir -p out/go/png && for f in out/go/*.svg; do resvg -w 900 --sans-serif-family "Liberation Sans" "$f" "out/go/png/$(basename "$f" .svg).png" 2>/dev/null; done; ls out/go/png'
+run = '''
+#!/usr/bin/env bash
+set -uo pipefail
+mkdir -p out/go/png
+rc=0
+for f in out/go/*.svg; do
+  resvg -w 900 --sans-serif-family "Liberation Sans" "$f" "out/go/png/$(basename "$f" .svg).png" || { echo "resvg failed: $f" >&2; rc=1; }
+done
+ls out/go/png
+exit $rc
+'''
 
 [tasks.go-html]
 description = "Render github-metrics.html from github-metrics.json: mise run go-html [-- json]"

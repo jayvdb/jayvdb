@@ -23,7 +23,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ $u.login }} · GitHub metrics</title>
+<title>{{ $u.login | html }} · GitHub metrics</title>
 <style>
 :root { color-scheme: light dark; --fg: #1f2328; --muted: #59636e; --line: #d1d9e0; --bg: #fff; --bg2: #f6f8fa; }
 @media (prefers-color-scheme: dark) { :root { --fg: #e6edf3; --muted: #9198a1; --line: #3d444d; --bg: #0d1117; --bg2: #151b23; } }
@@ -55,7 +55,7 @@ footer { margin-top: 2rem; font-size: .85rem; }
 <header>
 <img src="{{ $u.avatarURL }}" alt="">
 <div>
-<h1>{{ $u.name }} <span class="muted">@{{ $u.login }}</span></h1>
+<h1>{{ $u.name | html }} <span class="muted">@{{ $u.login | html }}</span></h1>
 <div class="muted">Joined GitHub {{ (time.Parse time.RFC3339 $u.createdAt).Format "2 Jan 2006" }}
 {{- with $m.config.timezone.name }} · {{ . }}{{ end }} · {{ template "n" $u.followers }} followers · {{ template "n" $u.following }} following · {{ template "n" $u.organizations }} organizations</div>
 </div>
@@ -111,7 +111,7 @@ footer { margin-top: 2rem; font-size: .85rem; }
 {{- end }}
 
 {{- $lr := index $p "languages.recent" }}
-{{- if not $lr.skipped }}
+{{- if and $lr (not $lr.skipped) }}
 <h2>Recently used languages <span class="muted">({{ template "n" $lr.commits }} commits, {{ template "n" $lr.files }} files, last {{ template "n" $lr.days }} days)</span></h2>
 {{ template "langs" $lr.favorites }}
 {{- with $lr.repos }}
@@ -141,10 +141,10 @@ footer { margin-top: 2rem; font-size: .85rem; }
 {{- if and (not $n.skipped) $n.list }}
 <h2>Notable contributions</h2>
 <table>
-<thead><tr><th>Repository</th><th class="num">Stars</th><th class="num">Forks</th><th class="num">Commits</th><th class="num">PRs</th><th class="num">Issues</th></tr></thead>
+<thead><tr><th>Repository</th><th class="num">Stars</th><th class="num">Forks</th><th class="num">My commits</th><th class="num">Share</th><th class="num">Total commits</th><th class="num">PRs</th><th class="num">Issues</th></tr></thead>
 <tbody>
 {{- range $n.list }}
-<tr><td><a href="https://github.com/{{ .repo }}">{{ .repo }}</a>{{ with .description }}<br><span class="muted">{{ . }}</span>{{ end }}</td><td class="num">{{ template "n" .stargazerCount }}</td><td class="num">{{ template "n" .forkCount }}</td><td class="num">{{ template "n" .commits }}</td><td class="num">{{ template "n" .pulls }}</td><td class="num">{{ template "n" .issues }}</td></tr>
+<tr><td><a href="https://github.com/{{ .repo }}">{{ .repo }}</a>{{ if index . "maintainer" }} <span class="rank rank-S" title="maintainer">M</span>{{ end }}{{ with index . "description" }}<br><span class="muted">{{ . | html }}</span>{{ end }}</td><td class="num">{{ template "n" (index . "stargazerCount") }}</td><td class="num">{{ template "n" (index . "forkCount") }}</td><td class="num">{{ with index . "commits" }}{{ template "n" . }}{{ else }}–{{ end }}</td><td class="num">{{ with index . "percentage" }}{{ template "pct" . }}{{ else }}–{{ end }}</td><td class="num">{{ template "n" (index . "history") }}</td><td class="num">{{ template "n" (index . "pulls") }}</td><td class="num">{{ template "n" (index . "issues") }}</td></tr>
 {{- end }}
 </tbody>
 </table>

@@ -21,7 +21,7 @@
           Recently used languages
         </text>
         <text x="240" y="65" font-size="11" fill="#666666" text-anchor="middle">
-          estimation from 286.1 kB of code in 3198 edited files across 160 commits over last 20 days
+          estimation from 258.2 kB of code in 3045 edited files across 161 commits over last 20 days
         </text>
         <g transform="translate(10,79)">
           <svg class="bar" width="460" height="8" role="img" aria-label="Recently used languages distribution">
@@ -33,106 +33,106 @@
             </mask>
             <rect mask="url(#languages-bar-recent)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
             <g class="languages-recent">
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="0.00" y="0" width="319.59" height="8" fill="#f1e05a" data-language="JavaScript"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="319.59" y="0" width="59.99" height="8" fill="#3572A5" data-language="Python"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="379.59" y="0" width="48.32" height="8" fill="#7d9199" data-language="Open Policy Agent"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="427.91" y="0" width="8.53" height="8" fill="#ec915c" data-language="Zig"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="436.43" y="0" width="7.39" height="8" fill="#0298c3" data-language="Perl"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="443.83" y="0" width="6.94" height="8" fill="#89e051" data-language="Shell"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="450.77" y="0" width="6.73" height="8" fill="#00B4AB" data-language="Dart"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="457.50" y="0" width="1.33" height="8" fill="#384d54" data-language="Dockerfile"/>
-              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="458.83" y="0" width="1.17" height="8" fill="#cccccc" data-language="Other"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="0.00" y="0" width="328.09" height="8" fill="#f1e05a" data-language="JavaScript"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="328.09" y="0" width="57.76" height="8" fill="#3572A5" data-language="Python"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="385.85" y="0" width="49.08" height="8" fill="#7d9199" data-language="Open Policy Agent"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="434.93" y="0" width="7.67" height="8" fill="#0298c3" data-language="Perl"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="442.59" y="0" width="7.20" height="8" fill="#89e051" data-language="Shell"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="449.80" y="0" width="4.42" height="8" fill="#ec915c" data-language="Zig"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="454.22" y="0" width="3.49" height="8" fill="#00B4AB" data-language="Dart"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="457.71" y="0" width="1.12" height="8" fill="#384d54" data-language="Dockerfile"/>
+              <rect class="language-bar-recent" mask="url(#languages-bar-recent)" x="458.82" y="0" width="1.18" height="8" fill="#cccccc" data-language="Other"/>
             </g>
           </svg>
         </g>
         <g class="languages-names">
           <g data-language="JavaScript">
-            <g transform="translate(38,97)">
+            <g transform="translate(35,97)">
               <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
                 <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
               </svg>
             </g>
-            <text x="62" y="109" font-size="14" fill="#777777">
+            <text x="59" y="109" font-size="14" fill="#777777">
               JavaScript
             </text>
           </g>
           <g data-language="Python">
-            <g transform="translate(151,97)">
+            <g transform="translate(148,97)">
               <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
                 <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
               </svg>
             </g>
-            <text x="175" y="109" font-size="14" fill="#777777">
+            <text x="172" y="109" font-size="14" fill="#777777">
               Python
             </text>
           </g>
           <g data-language="Open Policy Agent">
-            <g transform="translate(243,97)">
+            <g transform="translate(240,97)">
               <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
                 <path fill="#7d9199" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
               </svg>
             </g>
-            <text x="267" y="109" font-size="14" fill="#777777">
+            <text x="264" y="109" font-size="14" fill="#777777">
               Open Policy Agent
             </text>
           </g>
-          <g data-language="Zig">
-            <g transform="translate(407,97)">
-              <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-                <path fill="#ec915c" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-              </svg>
-            </g>
-            <text x="431" y="109" font-size="14" fill="#777777">
-              Zig
-            </text>
-          </g>
           <g data-language="Perl">
-            <g transform="translate(46,117)">
+            <g transform="translate(404,97)">
               <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
                 <path fill="#0298c3" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
               </svg>
             </g>
-            <text x="70" y="129" font-size="14" fill="#777777">
+            <text x="428" y="109" font-size="14" fill="#777777">
               Perl
             </text>
           </g>
           <g data-language="Shell">
-            <g transform="translate(119,117)">
+            <g transform="translate(49,117)">
               <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
                 <path fill="#89e051" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
               </svg>
             </g>
-            <text x="143" y="129" font-size="14" fill="#777777">
+            <text x="73" y="129" font-size="14" fill="#777777">
               Shell
             </text>
           </g>
+          <g data-language="Zig">
+            <g transform="translate(128,117)">
+              <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+                <path fill="#ec915c" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+              </svg>
+            </g>
+            <text x="152" y="129" font-size="14" fill="#777777">
+              Zig
+            </text>
+          </g>
           <g data-language="Dart">
-            <g transform="translate(198,117)">
+            <g transform="translate(195,117)">
               <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
                 <path fill="#00B4AB" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
               </svg>
             </g>
-            <text x="222" y="129" font-size="14" fill="#777777">
+            <text x="219" y="129" font-size="14" fill="#777777">
               Dart
             </text>
           </g>
           <g data-language="Dockerfile">
-            <g transform="translate(273,117)">
+            <g transform="translate(270,117)">
               <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
                 <path fill="#384d54" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
               </svg>
             </g>
-            <text x="297" y="129" font-size="14" fill="#777777">
+            <text x="294" y="129" font-size="14" fill="#777777">
               Dockerfile
             </text>
           </g>
           <g data-language="Other">
-            <g transform="translate(383,117)">
+            <g transform="translate(380,117)">
               <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
                 <path fill="#cccccc" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
               </svg>
             </g>
-            <text x="407" y="129" font-size="14" fill="#777777">
+            <text x="404" y="129" font-size="14" fill="#777777">
               Other
             </text>
           </g>

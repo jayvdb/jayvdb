@@ -325,6 +325,13 @@ jobs:
           plugin_reactions_days: 30
           plugin_reactions_details: count, percentage
 
+      - name: Upload renders
+        if: always() && github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v7
+        with:
+          name: resources
+          path: "*.svg"
+
   json:
     name: Generate JSON
     runs-on: ubuntu-latest
@@ -334,6 +341,7 @@ jobs:
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           dryrun: ${{ github.event_name == 'pull_request' }}
+          combined: true
 
           config_output: json
           output_condition: data-changed
@@ -386,6 +394,13 @@ jobs:
           plugin_stackoverflow_lines: 2
           query: '{"superuser_id": 675050}'
 
+      - name: Upload renders
+        if: always() && github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v7
+        with:
+          name: json
+          path: github-metrics.json
+
   metrics:
     name: Generate readme metrics
     runs-on: ubuntu-latest
@@ -395,6 +410,7 @@ jobs:
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           dryrun: ${{ github.event_name == 'pull_request' }}
+          combined: true
 
           output_condition: data-changed
           config_timezone: Australia/Perth
@@ -445,3 +461,10 @@ jobs:
           plugin_stackoverflow_sections: questions-top, answers-top, answers-recent
           plugin_stackoverflow_limit: 2
           plugin_stackoverflow_lines: 2
+
+      - name: Upload renders
+        if: always() && github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v7
+        with:
+          name: metrics
+          path: github-metrics.svg

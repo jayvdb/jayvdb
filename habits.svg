@@ -33,10 +33,10 @@
           Commit activity per hour of day
         </text>
         <g data-block="chart-bars">
-          <text x="18" y="145" font-size="6" fill="#666666" text-anchor="middle">
-            10
+          <text x="18" y="148" font-size="6" fill="#666666" text-anchor="middle">
+            9
           </text>
-          <rect x="14" y="147" width="7" height="33" rx="3" ry="3" fill="#30a14e"/>
+          <rect x="14" y="150" width="7" height="30" rx="3" ry="3" fill="#30a14e"/>
           <text x="18" y="192" font-size="10" fill="#666666" text-anchor="middle">
             00
           </text>
@@ -75,10 +75,10 @@
           <text x="114" y="192" font-size="10" fill="#666666" text-anchor="middle">
             05
           </text>
-          <text x="134" y="168" font-size="6" fill="#666666" text-anchor="middle">
-            3
+          <text x="134" y="171" font-size="6" fill="#666666" text-anchor="middle">
+            2
           </text>
-          <rect x="130" y="170" width="7" height="10" rx="3" ry="3" fill="#9be9a8"/>
+          <rect x="130" y="173" width="7" height="7" rx="3" ry="3" fill="#9be9a8"/>
           <text x="134" y="192" font-size="10" fill="#666666" text-anchor="middle">
             06
           </text>
@@ -117,10 +117,10 @@
           <text x="230" y="192" font-size="10" fill="#666666" text-anchor="middle">
             11
           </text>
-          <text x="250" y="151" font-size="6" fill="#666666" text-anchor="middle">
-            8
+          <text x="250" y="148" font-size="6" fill="#666666" text-anchor="middle">
+            9
           </text>
-          <rect x="246" y="153" width="7" height="27" rx="3" ry="3" fill="#30a14e"/>
+          <rect x="246" y="150" width="7" height="30" rx="3" ry="3" fill="#30a14e"/>
           <text x="250" y="192" font-size="10" fill="#666666" text-anchor="middle">
             12
           </text>
@@ -138,10 +138,10 @@
           <text x="288" y="192" font-size="10" fill="#666666" text-anchor="middle">
             14
           </text>
-          <text x="308" y="168" font-size="6" fill="#666666" text-anchor="middle">
-            3
+          <text x="308" y="161" font-size="6" fill="#666666" text-anchor="middle">
+            5
           </text>
-          <rect x="304" y="170" width="7" height="10" rx="3" ry="3" fill="#9be9a8"/>
+          <rect x="304" y="163" width="7" height="17" rx="3" ry="3" fill="#40c463"/>
           <text x="308" y="192" font-size="10" fill="#666666" text-anchor="middle">
             15
           </text>
@@ -206,15 +206,15 @@
           Commit activity per day of week
         </text>
         <g data-block="chart-bars">
-          <text x="24" y="266" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="24" y="267" font-size="6" fill="#666666" text-anchor="middle">
             10
           </text>
-          <rect x="21" y="268" width="7" height="16" rx="3" ry="3" fill="#40c463"/>
+          <rect x="21" y="269" width="7" height="15" rx="3" ry="3" fill="#40c463"/>
           <text x="24" y="296" font-size="10" fill="#666666" text-anchor="middle">
             Sun
           </text>
           <text x="56" y="232" font-size="6" fill="#666666" text-anchor="middle">
-            32
+            33
           </text>
           <rect x="53" y="234" width="7" height="50" rx="3" ry="3" fill="#216e39"/>
           <text x="56" y="296" font-size="10" fill="#666666" text-anchor="middle">
@@ -227,24 +227,24 @@
           <text x="88" y="296" font-size="10" fill="#666666" text-anchor="middle">
             Tue
           </text>
-          <text x="120" y="257" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="120" y="258" font-size="6" fill="#666666" text-anchor="middle">
             16
           </text>
-          <rect x="117" y="259" width="7" height="25" rx="3" ry="3" fill="#40c463"/>
+          <rect x="117" y="260" width="7" height="24" rx="3" ry="3" fill="#40c463"/>
           <text x="120" y="296" font-size="10" fill="#666666" text-anchor="middle">
             Wed
           </text>
-          <text x="152" y="252" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="152" y="253" font-size="6" fill="#666666" text-anchor="middle">
             19
           </text>
-          <rect x="149" y="254" width="7" height="30" rx="3" ry="3" fill="#30a14e"/>
+          <rect x="149" y="255" width="7" height="29" rx="3" ry="3" fill="#30a14e"/>
           <text x="152" y="296" font-size="10" fill="#666666" text-anchor="middle">
             Thu
           </text>
-          <text x="184" y="260" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="184" y="261" font-size="6" fill="#666666" text-anchor="middle">
             14
           </text>
-          <rect x="181" y="262" width="7" height="22" rx="3" ry="3" fill="#40c463"/>
+          <rect x="181" y="263" width="7" height="21" rx="3" ry="3" fill="#40c463"/>
           <text x="184" y="296" font-size="10" fill="#666666" text-anchor="middle">
             Fri
           </text>
@@ -262,16 +262,16 @@
         <text x="324" y="238" font-size="10" fill="#666666" text-anchor="end">
           JSON
         </text>
-        <rect x="330" y="232" width="34" height="7" rx="3" ry="3" fill="#40c463"/>
-        <text x="370" y="238" font-size="10" fill="#666666">
-          35%
+        <rect x="330" y="232" width="33" height="7" rx="3" ry="3" fill="#40c463"/>
+        <text x="369" y="238" font-size="10" fill="#666666">
+          34%
         </text>
         <text x="324" y="256" font-size="10" fill="#666666" text-anchor="end">
           YAML
         </text>
-        <rect x="330" y="250" width="32" height="7" rx="3" ry="3" fill="#40c463"/>
-        <text x="368" y="256" font-size="10" fill="#666666">
-          33%
+        <rect x="330" y="250" width="31" height="7" rx="3" ry="3" fill="#40c463"/>
+        <text x="367" y="256" font-size="10" fill="#666666">
+          32%
         </text>
         <text x="324" y="274" font-size="10" fill="#666666" text-anchor="end">
           XML
@@ -285,7 +285,7 @@
         </text>
         <rect x="330" y="286" width="7" height="7" rx="3" ry="3" fill="#9be9a8"/>
         <text x="343" y="292" font-size="10" fill="#666666">
-          8%
+          7%
         </text>
         <text x="324" y="310" font-size="10" fill="#666666" text-anchor="end">
           TOML
@@ -297,9 +297,9 @@
         <text x="324" y="328" font-size="10" fill="#666666" text-anchor="end">
           HTML
         </text>
-        <rect x="330" y="322" width="2" height="7" rx="3" ry="3" fill="#9be9a8"/>
-        <text x="339" y="328" font-size="10" fill="#666666">
-          2%
+        <rect x="330" y="322" width="4" height="7" rx="3" ry="3" fill="#9be9a8"/>
+        <text x="341" y="328" font-size="10" fill="#666666">
+          5%
         </text>
         <text x="324" y="346" font-size="10" fill="#666666" text-anchor="end">
           Open Policy A…

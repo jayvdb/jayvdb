@@ -6,9 +6,10 @@ name: Metrics
   # Lines below let you run workflow manually and on each commit (optional)
   workflow_dispatch:
   push: {branches: ["master", "main"]}
+  pull_request: {branches: ["main"]}
 
 concurrency:  # Queue workflows rather than overlap them
-  group: metrics
+  group: metrics-${{ github.ref }}
 
 jobs:
   resources:
@@ -22,6 +23,7 @@ jobs:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -51,6 +53,7 @@ jobs:
         with:
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -72,6 +75,7 @@ jobs:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -112,6 +116,7 @@ jobs:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -140,6 +145,7 @@ jobs:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -164,6 +170,7 @@ jobs:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -188,6 +195,7 @@ jobs:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -224,6 +232,7 @@ jobs:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -259,6 +268,7 @@ jobs:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -289,6 +299,7 @@ jobs:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -322,6 +333,7 @@ jobs:
         uses: jayvdb/github-metrics@graphql-fixes
         with:
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
 
           config_output: json
           output_condition: data-changed
@@ -382,6 +394,7 @@ jobs:
         uses: jayvdb/github-metrics@graphql-fixes
         with:
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
 
           output_condition: data-changed
           config_timezone: Australia/Perth

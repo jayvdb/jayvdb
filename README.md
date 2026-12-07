@@ -41,7 +41,6 @@ these files are no longer re-generated and are frozen at their last update:
   - snippet.svg        (plugin `code` not supported)
   - stackoverflow.svg  (plugin `stackoverflow` not supported; also feeds the
                         reputation badges above)
-  - github-metrics.html (insights output not supported; linked from the SVGs below)
   - README.md          (`markdown` template not supported; TEMPLATE.md is no
                         longer rendered, so edit README.md directly)
 -->
@@ -52,9 +51,11 @@ these files are no longer re-generated and are frozen at their last update:
 <img src="./stats.svg">
 </a>
 
+<!--
 <a href="https://rawcdn.githack.com/jayvdb/jayvdb/main/github-metrics.html">
 <img src="./lines.svg">
 </a>
+-->
 
 ### 📚 Most used languages
 
@@ -80,9 +81,11 @@ these files are no longer re-generated and are frozen at their last update:
 <img src="./achievements.svg">
 </a>
 
+<!--
 ### Followup
 
 ![](./followup.svg)
+-->
 
 ![](./reactions.svg)
 
@@ -97,6 +100,7 @@ these files are no longer re-generated and are frozen at their last update:
 <img src="./calendar.svg">
 </a>
 
+<!--
 ### Code snippet
 
 ![](./snippet.svg)
@@ -106,9 +110,10 @@ these files are no longer re-generated and are frozen at their last update:
 <a href="https://stackoverflow.com/users/5037965">
 <img src="./stackoverflow.svg">
 </a>
+-->
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <h6 align="right"><em>
-    Generated daily with <a href="https://github.com/lowlighter/metrics">lowlighter/metrics v3.35.0-beta</a> 🛠️ <!-- VERSION => MAJOR.minor.patch -->
+    Generated daily with <a href="https://github.com/jayvdb/github-metrics">jayvdb/github-metrics</a> 🛠️
 </em></h6>

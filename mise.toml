@@ -2,6 +2,7 @@
 gh = "latest"
 uv = "latest"
 resvg = "latest"
+gomplate = "latest"
 
 [env]
 METRICS_GO = "{{ env.HOME }}/golang/github-metrics"
@@ -73,3 +74,11 @@ done
 [tasks.go-png]
 description = "Rasterize out/go/*.svg to out/go/png/ for viewing"
 run = 'mkdir -p out/go/png && for f in out/go/*.svg; do resvg -w 900 --sans-serif-family "Liberation Sans" "$f" "out/go/png/$(basename "$f" .svg).png" 2>/dev/null; done; ls out/go/png'
+
+[tasks.go-html]
+description = "Render github-metrics.html from github-metrics.json: mise run go-html [-- json]"
+run = '''
+#!/usr/bin/env bash
+set -euo pipefail
+gomplate -d "m=${1:-github-metrics.json}" -f github-metrics.html.tmpl -o github-metrics.html
+'''

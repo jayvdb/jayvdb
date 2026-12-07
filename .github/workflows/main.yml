@@ -335,7 +335,11 @@ jobs:
   json:
     name: Generate JSON
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
+      - uses: actions/checkout@v7
+
       - name: Generate JSON
         uses: jayvdb/github-metrics@graphql-fixes
         with:
@@ -394,12 +398,30 @@ jobs:
           plugin_stackoverflow_lines: 2
           query: '{"superuser_id": 675050}'
 
+      - uses: jdx/mise-action@v5
+
+      - name: Render github-metrics.html
+        run: mise run go-html
+
+      - name: Commit github-metrics.html
+        if: github.event_name != 'pull_request'
+        run: |
+          git restore github-metrics.json
+          git diff --quiet github-metrics.html && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update github-metrics.html - [GitHub Action]" github-metrics.html
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
+
       - name: Upload renders
         if: always() && github.event_name == 'pull_request'
         uses: actions/upload-artifact@v7
         with:
           name: json
-          path: github-metrics.json
+          path: |
+            github-metrics.json
+            github-metrics.html
 
   metrics:
     name: Generate readme metrics

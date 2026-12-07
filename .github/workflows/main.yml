@@ -391,6 +391,7 @@ jobs:
           plugin_notable_from: all
           plugin_notable_filter: stars:>50
           plugin_notable_indepth: true
+          plugin_notable_types: commit, issue, pull_request
           plugin_stackoverflow: true
           plugin_stackoverflow_user: 5037965
           plugin_stackoverflow_sections: questions-top, answers-top, answers-recent

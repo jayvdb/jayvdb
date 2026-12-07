@@ -117,10 +117,10 @@
           <text x="230" y="192" font-size="10" fill="#666666" text-anchor="middle">
             11
           </text>
-          <text x="250" y="161" font-size="6" fill="#666666" text-anchor="middle">
-            5
+          <text x="250" y="158" font-size="6" fill="#666666" text-anchor="middle">
+            6
           </text>
-          <rect x="246" y="163" width="7" height="17" rx="3" ry="3" fill="#40c463"/>
+          <rect x="246" y="160" width="7" height="20" rx="3" ry="3" fill="#40c463"/>
           <text x="250" y="192" font-size="10" fill="#666666" text-anchor="middle">
             12
           </text>
@@ -213,10 +213,10 @@
           <text x="24" y="296" font-size="10" fill="#666666" text-anchor="middle">
             Sun
           </text>
-          <text x="56" y="250" font-size="6" fill="#666666" text-anchor="middle">
-            12
+          <text x="56" y="248" font-size="6" fill="#666666" text-anchor="middle">
+            13
           </text>
-          <rect x="53" y="252" width="7" height="32" rx="3" ry="3" fill="#30a14e"/>
+          <rect x="53" y="250" width="7" height="34" rx="3" ry="3" fill="#30a14e"/>
           <text x="56" y="296" font-size="10" fill="#666666" text-anchor="middle">
             Mon
           </text>

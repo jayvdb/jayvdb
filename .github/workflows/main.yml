@@ -6,9 +6,10 @@ name: Metrics
   # Lines below let you run workflow manually and on each commit (optional)
   workflow_dispatch:
   push: {branches: ["master", "main"]}
+  pull_request: {branches: ["main"]}
 
 concurrency:  # Queue workflows rather than overlap them
-  group: metrics
+  group: metrics-${{ github.ref }}
 
 jobs:
   resources:
@@ -17,11 +18,12 @@ jobs:
     steps:
       - name: Update stats.svg
         if: always()
-        uses: lowlighter/metrics@main
+        uses: jayvdb/github-metrics@graphql-fixes
         with:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -47,10 +49,11 @@ jobs:
 
       - name: Update stargazers.svg
         if: ${{ false }}
-        uses: lowlighter/metrics@main
+        uses: jayvdb/github-metrics@graphql-fixes
         with:
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -65,35 +68,14 @@ jobs:
           plugin_stargazers_charts: true
           plugin_stargazers_charts_type: chartist
 
-      - name: Update lines.svg
-        if: always()
-        uses: lowlighter/metrics@main
-        with:
-          user: jayvdb
-          token: ${{ secrets.METRICS_TOKEN }}
-          committer_branch: main
-          committer_message: Update ${filename} - [GitHub Action]
-          config_timezone: Etc/UTC
-
-          config_display: large
-          filename: lines.svg
-          config_output: svg
-
-          base: ""
-          repositories_skipped: jayvdb/jayvdb.github.io, jayvdb/wyam-test, jayvdb/pywikibot-osx-wheels, jayvdb/pe-id-en, jayvdb/emplace-data, jayvdb/my-ci-test
-
-          plugin_lines: true
-          plugin_lines_sections: base, repositories, history
-          plugin_lines_repositories_limit: 10
-          plugin_lines_skipped: jayvdb/jayvdb.github.io, jayvdb/wyam-test, jayvdb/pywikibot-osx-wheels, jayvdb/pe-id-en, jayvdb/emplace-data, jayvdb/my-ci-test
-
       - name: Update notable.svg
         if: always()
-        uses: lowlighter/metrics@main
+        uses: jayvdb/github-metrics@graphql-fixes
         with:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -129,11 +111,12 @@ jobs:
 
       - name: Update habits.svg
         if: always()
-        uses: lowlighter/metrics@main
+        uses: jayvdb/github-metrics@graphql-fixes
         with:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -157,11 +140,12 @@ jobs:
 
       - name: Update isocalendar.svg
         if: always()
-        uses: lowlighter/metrics@main
+        uses: jayvdb/github-metrics@graphql-fixes
         with:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -181,11 +165,12 @@ jobs:
 
       - name: Update calendar.svg
         if: always()
-        uses: lowlighter/metrics@main
+        uses: jayvdb/github-metrics@graphql-fixes
         with:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -203,68 +188,14 @@ jobs:
           plugin_calendar: true
           plugin_calendar_limit: 4
 
-      - name: Update snippet.svg
-        if: always()
-        uses: lowlighter/metrics@main
-        with:
-          # Common config
-          user: jayvdb
-          token: ${{ secrets.METRICS_TOKEN }}
-          committer_branch: main
-          committer_message: Update ${filename} - [GitHub Action]
-          config_timezone: Etc/UTC
-
-          # Output file
-          template: classic
-          config_display: large
-          filename: snippet.svg
-          config_output: svg
-
-          # Output info
-          base: ""
-          repositories_skipped: jayvdb/jayvdb.github.io, jayvdb/wyam-test, jayvdb/pywikibot-osx-wheels, jayvdb/pe-id-en, jayvdb/emplace-data, jayvdb/my-ci-test
-
-          plugin_code: true
-          plugin_code_days: 7
-          plugin_code_lines: 12
-          plugin_code_load: 1000
-          plugin_code_visibility: public
-          plugin_code_languages: python, javascript, typescript, cmake, c, dockerfile, java
-          plugin_code_skipped: jayvdb/jayvdb, jayvdb/jayvdb.github.io
-
-      - name: Update followup.svg
-        if: always()
-        uses: lowlighter/metrics@main
-        with:
-          # Common config
-          user: jayvdb
-          token: ${{ secrets.METRICS_TOKEN }}
-          committer_branch: main
-          committer_message: Update ${filename} - [GitHub Action]
-          config_timezone: Etc/UTC
-
-          # Output file
-          template: classic
-          config_display: large
-          filename: followup.svg
-          config_output: svg
-
-          # Output info
-          base: ""
-          base_indepth: true
-          repositories_skipped: jayvdb/jayvdb.github.io, jayvdb/wyam-test, jayvdb/pywikibot-osx-wheels, jayvdb/pe-id-en, jayvdb/emplace-data, jayvdb/my-ci-test
-
-          plugin_followup: true
-          plugin_followup_sections: repositories
-          plugin_followup_indepth: true
-
       - name: Update languages.svg
         if: always()
-        uses: lowlighter/metrics@main
+        uses: jayvdb/github-metrics@graphql-fixes
         with:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -296,11 +227,12 @@ jobs:
 
       - name: Update recent-languages.svg
         if: always()
-        uses: lowlighter/metrics@main
+        uses: jayvdb/github-metrics@graphql-fixes
         with:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -331,11 +263,12 @@ jobs:
 
       - name: Update achievements.svg
         if: always()
-        uses: lowlighter/metrics@main
+        uses: jayvdb/github-metrics@graphql-fixes
         with:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -359,39 +292,14 @@ jobs:
           extras_css: |  # Make it prettier
             h2, h3 { margin: 0px; opacity: 0%; width: 0px; height: 0px; }
 
-      - name: Update stackoverflow.svg
-        if: always()
-        uses: lowlighter/metrics@main
-        with:
-          # Common config
-          user: jayvdb
-          token: ${{ secrets.METRICS_TOKEN }}
-          committer_branch: main
-          committer_message: Update ${filename} - [GitHub Action]
-          config_timezone: Etc/UTC
-
-          # Output file
-          template: classic
-          config_display: large
-          filename: stackoverflow.svg
-          config_output: svg
-
-          # Output info
-          base: ""
-
-          plugin_stackoverflow: true
-          plugin_stackoverflow_user: 5037965
-          plugin_stackoverflow_sections: answers-top, answers-recent
-          plugin_stackoverflow_limit: 4
-          plugin_stackoverflow_lines: 4
-
       - name: Update reactions.svg
         if: always()
-        uses: lowlighter/metrics@main
+        uses: jayvdb/github-metrics@graphql-fixes
         with:
           # Common config
           user: jayvdb
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
           committer_branch: main
           committer_message: Update ${filename} - [GitHub Action]
           config_timezone: Etc/UTC
@@ -417,17 +325,30 @@ jobs:
           plugin_reactions_days: 30
           plugin_reactions_details: count, percentage
 
+      - name: Upload renders
+        if: always() && github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v7
+        with:
+          name: resources
+          path: "*.svg"
+
   json:
     name: Generate JSON
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
+      - uses: actions/checkout@v7
+
       - name: Generate JSON
-        uses: lowlighter/metrics@main
+        uses: jayvdb/github-metrics@graphql-fixes
         with:
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
+          combined: true
 
           config_output: json
-          output_action: skip-if-only-metadata-changed
+          output_condition: data-changed
           plugins_errors_fatal: true
 
           user: jayvdb
@@ -470,6 +391,7 @@ jobs:
           plugin_notable_from: all
           plugin_notable_filter: stars:>50
           plugin_notable_indepth: true
+          plugin_notable_types: commit, issue, pull_request
           plugin_stackoverflow: true
           plugin_stackoverflow_user: 5037965
           plugin_stackoverflow_sections: questions-top, answers-top, answers-recent
@@ -477,16 +399,43 @@ jobs:
           plugin_stackoverflow_lines: 2
           query: '{"superuser_id": 675050}'
 
+      - uses: jdx/mise-action@v5
+
+      - name: Render github-metrics.html
+        run: mise run go-html
+
+      - name: Commit github-metrics.html
+        if: github.event_name != 'pull_request'
+        run: |
+          git restore github-metrics.json
+          git diff --quiet github-metrics.html && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update github-metrics.html - [GitHub Action]" github-metrics.html
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
+
+      - name: Upload renders
+        if: always() && github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v7
+        with:
+          name: json
+          path: |
+            github-metrics.json
+            github-metrics.html
+
   metrics:
     name: Generate readme metrics
     runs-on: ubuntu-latest
     steps:
       - name: Update github-metrics.svg
-        uses: lowlighter/metrics@main
+        uses: jayvdb/github-metrics@graphql-fixes
         with:
           token: ${{ secrets.METRICS_TOKEN }}
+          dryrun: ${{ github.event_name == 'pull_request' }}
+          combined: true
 
-          output_action: skip-if-only-metadata-changed
+          output_condition: data-changed
           config_timezone: Australia/Perth
 
           user: jayvdb
@@ -536,55 +485,9 @@ jobs:
           plugin_stackoverflow_limit: 2
           plugin_stackoverflow_lines: 2
 
-  insights:
-    name: Generate insights html
-    runs-on: ubuntu-latest
-    steps:
-      - name: Update 'Insights' HTML
-        if: false
-        uses: lowlighter/metrics@main
+      - name: Upload renders
+        if: always() && github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v7
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
-
-          # Options
-          config_output: insights
-          output_action: skip-if-only-metadata-changed
-          user: jayvdb
-          template: classic
-          repositories_skipped: jayvdb/jayvdb.github.io, jayvdb/wyam-test, jayvdb/pywikibot-osx-wheels, jayvdb/pe-id-en, jayvdb/emplace-data, jayvdb/my-ci-test
-
-          plugin_activity_visibility: public
-          plugin_code_visibility: public
-
-  readme-template:  # Use the template and generated resources to update the README
-    name: Generate README
-    runs-on: ubuntu-latest
-    steps:
-      - name: Update README.md
-        uses: lowlighter/metrics@main
-        with:
-          # Common config
-          user: jayvdb
-          token: ${{ secrets.METRICS_TOKEN }}
-          output_action: skip-if-only-metadata-changed
-          committer_branch: main
-          committer_message: Update ${filename} - [GitHub Action]
-          config_timezone: Etc/UTC
-
-          # Input file
-          markdown: https://raw.githubusercontent.com/jayvdb/jayvdb/main/TEMPLATE.md
-
-          # Output file
-          template: markdown
-          filename: README.md
-          config_output: markdown
-
-          repositories_skipped: jayvdb/jayvdb.github.io, jayvdb/wyam-test, jayvdb/pywikibot-osx-wheels, jayvdb/pe-id-en, jayvdb/emplace-data, jayvdb/my-ci-test
-
-          plugin_stackoverflow: true
-          plugin_stackoverflow_user: 5037965
-          plugin_stackoverflow_sections: questions-top, answers-top, answers-recent
-          plugin_stackoverflow_limit: 3
-          plugin_stackoverflow_lines: 0
-
-          query: '{"superuser_id": 675050}'
+          name: metrics
+          path: github-metrics.svg

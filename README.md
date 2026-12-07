@@ -33,15 +33,29 @@ Other analytics that show that the following is accurate:
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+<!--
+Since switching from lowlighter/metrics to the Go port (jayvdb/github-metrics),
+these files are no longer re-generated and are frozen at their last update:
+  - lines.svg          (plugin `lines` not supported)
+  - followup.svg       (plugin `followup` not supported)
+  - snippet.svg        (plugin `code` not supported)
+  - stackoverflow.svg  (plugin `stackoverflow` not supported; also feeds the
+                        reputation badges above)
+  - README.md          (`markdown` template not supported; TEMPLATE.md is no
+                        longer rendered, so edit README.md directly)
+-->
+
 ### 📈 Stats
 
 <a href="https://rawcdn.githack.com/jayvdb/jayvdb/main/github-metrics.html">
 <img src="./stats.svg">
 </a>
 
+<!--
 <a href="https://rawcdn.githack.com/jayvdb/jayvdb/main/github-metrics.html">
 <img src="./lines.svg">
 </a>
+-->
 
 ### 📚 Most used languages
 
@@ -67,9 +81,11 @@ Other analytics that show that the following is accurate:
 <img src="./achievements.svg">
 </a>
 
+<!--
 ### Followup
 
 ![](./followup.svg)
+-->
 
 ![](./reactions.svg)
 
@@ -84,6 +100,7 @@ Other analytics that show that the following is accurate:
 <img src="./calendar.svg">
 </a>
 
+<!--
 ### Code snippet
 
 ![](./snippet.svg)
@@ -93,9 +110,10 @@ Other analytics that show that the following is accurate:
 <a href="https://stackoverflow.com/users/5037965">
 <img src="./stackoverflow.svg">
 </a>
+-->
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <h6 align="right"><em>
-    Generated daily with <a href="https://github.com/lowlighter/metrics">lowlighter/metrics v3.35.0-beta</a> 🛠️ <!-- VERSION => MAJOR.minor.patch -->
+    Generated daily with <a href="https://github.com/jayvdb/github-metrics">jayvdb/github-metrics</a> 🛠️
 </em></h6>

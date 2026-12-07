@@ -24,12 +24,27 @@
   -->
 </p>
 
+[![@jayvdb's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=jayvdb&theme=0)](https://git-wrapped.com/2026/jayvdb)
+
 Other analytics that show that the following is accurate:
 
 - https://ossinsight.io/analyze/jayvdb
 - https://codetrace.com/users/jayvdb (Analyzed in 2022; re-analysis appears to be broken)
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+<!--
+Since switching from lowlighter/metrics to the Go port (jayvdb/github-metrics),
+these files are no longer re-generated and are frozen at their last update:
+  - lines.svg          (plugin `lines` not supported)
+  - followup.svg       (plugin `followup` not supported)
+  - snippet.svg        (plugin `code` not supported)
+  - stackoverflow.svg  (plugin `stackoverflow` not supported; also feeds the
+                        reputation badges above)
+  - github-metrics.html (insights output not supported; linked from the SVGs below)
+  - README.md          (`markdown` template not supported; TEMPLATE.md is no
+                        longer rendered, so edit README.md directly)
+-->
 
 ### 📈 Stats
 

@@ -1,0 +1,75 @@
+[tools]
+gh = "latest"
+uv = "latest"
+resvg = "latest"
+
+[env]
+METRICS_GO = "{{ env.HOME }}/golang/github-metrics"
+
+[tasks.go-configs]
+description = "Generate metrics-cli --config files from the GHA workflow into out/go/configs"
+run = '''
+#!/usr/bin/env bash
+set -euo pipefail
+rm -rf out/go/configs
+uv run -q --no-project --with pyyaml python - .github/workflows/main.yml out/go/configs <<'PY'
+"""Turn each metrics step in .github/workflows/main.yml into a flat
+inputs YAML usable with `metrics-cli --config`. Local experiment only."""
+import pathlib, sys, yaml
+
+DROP = {"token", "committer_token", "committer_message", "committer_branch",
+        "output_action", "debug", "filename", "markdown"}
+# Plugins / outputs the Go port (mjun0812/github-metrics) does not implement.
+UNSUPPORTED_PLUGINS = {"lines", "followup", "code", "stackoverflow"}
+UNSUPPORTED_OUTPUTS = {"insights", "markdown"}
+
+wf, outdir = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
+outdir.mkdir(parents=True, exist_ok=True)
+w = yaml.safe_load(wf.read_text())
+for job, j in w["jobs"].items():
+    for step in j.get("steps", []):
+        if "metrics" not in str(step.get("uses", "")):
+            continue
+        inp = dict(step.get("with") or {})
+        fmt = inp.get("config_output", "svg")
+        name = inp.get("filename") or f"github-metrics.{fmt}"
+        stem = name
+        if fmt in UNSUPPORTED_OUTPUTS or inp.get("template") == "markdown":
+            print(f"skip {stem}: output {fmt} unsupported", file=sys.stderr)
+            continue
+        enabled = {k[7:] for k, v in inp.items()
+                   if k.startswith("plugin_") and k.count("_") == 1 and v is True}
+        if not str(inp.get("base") or "").strip() and enabled and enabled <= UNSUPPORTED_PLUGINS:
+            print(f"skip {stem}: only unsupported plugins {sorted(enabled)}", file=sys.stderr)
+            continue
+        cfg = {k: v for k, v in inp.items() if k not in DROP}
+        cfg = {k: ("yes" if v is True else "no" if v is False else v) for k, v in cfg.items()}
+        cfg["notice_releases"] = "no"
+        (outdir / f"{stem}.yaml").write_text(yaml.safe_dump(cfg, sort_keys=False))
+        dropped = sorted(enabled & UNSUPPORTED_PLUGINS)
+        print(f"{stem}.yaml" + (f"  (unsupported, ignored: {dropped})" if dropped else ""))
+PY
+'''
+
+[tasks.go-render]
+description = "Render workflow jobs with the Go port: mise run go-render [-- stem ...]"
+depends = ["go-configs"]
+run = '''
+#!/usr/bin/env bash
+set -uo pipefail
+export GITHUB_TOKEN="${GITHUB_TOKEN:-$(gh auth token)}" GITHUB_ACTIONS=false
+mise run -C "$METRICS_GO" build >/dev/null
+cli="$METRICS_GO/bin/metrics-cli"
+stems=("$@"); [ $# -eq 0 ] && stems=($(ls out/go/configs | sed 's/\.yaml$//'))
+for s in "${stems[@]}"; do
+  start=$SECONDS
+  if "$cli" --no-env --config "out/go/configs/$s.yaml" --dryrun --filename - \
+      > "out/go/$s" 2> "out/go/$s.log"; then st=ok; else st=FAIL; fi
+  printf '%-18s %-4s %4ss %8s bytes  warns=%s\n' "$s" "$st" $((SECONDS-start)) \
+    "$(stat -c %s "out/go/$s")" "$(grep -c '"WARN"\|"ERROR"' "out/go/$s.log")"
+done
+'''
+
+[tasks.go-png]
+description = "Rasterize out/go/*.svg to out/go/png/ for viewing"
+run = 'mkdir -p out/go/png && for f in out/go/*.svg; do resvg -w 900 --sans-serif-family "Liberation Sans" "$f" "out/go/png/$(basename "$f" .svg).png" 2>/dev/null; done; ls out/go/png'

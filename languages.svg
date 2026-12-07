@@ -32,7 +32,7 @@
             <g class="languages-progress">
               <rect class="language-bar" mask="url(#languages-bar-most)" x="0.00" y="0" width="136.46" height="8" fill="#555555" data-language="C"/>
               <rect class="language-bar" mask="url(#languages-bar-most)" x="136.46" y="0" width="126.55" height="8" fill="#3572A5" data-language="Python"/>
-              <rect class="language-bar" mask="url(#languages-bar-most)" x="263.01" y="0" width="92.99" height="8" fill="#e34c26" data-language="HTML"/>
+              <rect class="language-bar" mask="url(#languages-bar-most)" x="263.01" y="0" width="93.00" height="8" fill="#e34c26" data-language="HTML"/>
               <rect class="language-bar" mask="url(#languages-bar-most)" x="356.01" y="0" width="67.89" height="8" fill="#4F5D95" data-language="PHP"/>
               <rect class="language-bar" mask="url(#languages-bar-most)" x="423.90" y="0" width="12.58" height="8" fill="#dea584" data-language="Rust"/>
               <rect class="language-bar" mask="url(#languages-bar-most)" x="436.48" y="0" width="9.15" height="8" fill="#b07219" data-language="Java"/>

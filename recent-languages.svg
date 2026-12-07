@@ -21,7 +21,7 @@
           Recently used languages
         </text>
         <text x="240" y="65" font-size="11" fill="#666666" text-anchor="middle">
-          estimation from 256.1 kB of code in 3028 edited files across 161 commits over last 19 days
+          estimation from 256.1 kB of code in 3028 edited files across 161 commits over last 20 days
         </text>
         <g transform="translate(10,79)">
           <svg class="bar" width="460" height="8" role="img" aria-label="Recently used languages distribution">

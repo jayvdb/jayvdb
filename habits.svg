@@ -131,10 +131,10 @@
           <text x="269" y="192" font-size="10" fill="#666666" text-anchor="middle">
             13
           </text>
-          <text x="288" y="165" font-size="6" fill="#666666" text-anchor="middle">
-            4
+          <text x="288" y="161" font-size="6" fill="#666666" text-anchor="middle">
+            5
           </text>
-          <rect x="285" y="167" width="7" height="13" rx="3" ry="3" fill="#40c463"/>
+          <rect x="285" y="163" width="7" height="17" rx="3" ry="3" fill="#40c463"/>
           <text x="288" y="192" font-size="10" fill="#666666" text-anchor="middle">
             14
           </text>
@@ -206,52 +206,52 @@
           Commit activity per day of week
         </text>
         <g data-block="chart-bars">
-          <text x="24" y="251" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="24" y="252" font-size="6" fill="#666666" text-anchor="middle">
             13
           </text>
-          <rect x="21" y="253" width="7" height="31" rx="3" ry="3" fill="#30a14e"/>
+          <rect x="21" y="254" width="7" height="30" rx="3" ry="3" fill="#30a14e"/>
           <text x="24" y="296" font-size="10" fill="#666666" text-anchor="middle">
             Sun
           </text>
           <text x="56" y="232" font-size="6" fill="#666666" text-anchor="middle">
-            21
+            22
           </text>
           <rect x="53" y="234" width="7" height="50" rx="3" ry="3" fill="#216e39"/>
           <text x="56" y="296" font-size="10" fill="#666666" text-anchor="middle">
             Mon
           </text>
-          <text x="88" y="261" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="88" y="262" font-size="6" fill="#666666" text-anchor="middle">
             9
           </text>
-          <rect x="85" y="263" width="7" height="21" rx="3" ry="3" fill="#40c463"/>
+          <rect x="85" y="264" width="7" height="20" rx="3" ry="3" fill="#40c463"/>
           <text x="88" y="296" font-size="10" fill="#666666" text-anchor="middle">
             Tue
           </text>
-          <text x="120" y="244" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="120" y="246" font-size="6" fill="#666666" text-anchor="middle">
             16
           </text>
-          <rect x="117" y="246" width="7" height="38" rx="3" ry="3" fill="#216e39"/>
+          <rect x="117" y="248" width="7" height="36" rx="3" ry="3" fill="#30a14e"/>
           <text x="120" y="296" font-size="10" fill="#666666" text-anchor="middle">
             Wed
           </text>
-          <text x="152" y="237" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="152" y="239" font-size="6" fill="#666666" text-anchor="middle">
             19
           </text>
-          <rect x="149" y="239" width="7" height="45" rx="3" ry="3" fill="#216e39"/>
+          <rect x="149" y="241" width="7" height="43" rx="3" ry="3" fill="#216e39"/>
           <text x="152" y="296" font-size="10" fill="#666666" text-anchor="middle">
             Thu
           </text>
-          <text x="184" y="246" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="184" y="248" font-size="6" fill="#666666" text-anchor="middle">
             15
           </text>
-          <rect x="181" y="248" width="7" height="36" rx="3" ry="3" fill="#30a14e"/>
+          <rect x="181" y="250" width="7" height="34" rx="3" ry="3" fill="#30a14e"/>
           <text x="184" y="296" font-size="10" fill="#666666" text-anchor="middle">
             Fri
           </text>
-          <text x="216" y="265" font-size="6" fill="#666666" text-anchor="middle">
+          <text x="216" y="266" font-size="6" fill="#666666" text-anchor="middle">
             7
           </text>
-          <rect x="213" y="267" width="7" height="17" rx="3" ry="3" fill="#40c463"/>
+          <rect x="213" y="268" width="7" height="16" rx="3" ry="3" fill="#40c463"/>
           <text x="216" y="296" font-size="10" fill="#666666" text-anchor="middle">
             Sat
           </text>
@@ -263,8 +263,8 @@
           JSON
         </text>
         <rect x="330" y="232" width="34" height="7" rx="3" ry="3" fill="#40c463"/>
-        <text x="371" y="238" font-size="10" fill="#666666">
-          36%
+        <text x="370" y="238" font-size="10" fill="#666666">
+          35%
         </text>
         <text x="324" y="256" font-size="10" fill="#666666" text-anchor="end">
           YAML
@@ -278,14 +278,14 @@
         </text>
         <rect x="330" y="268" width="12" height="7" rx="3" ry="3" fill="#9be9a8"/>
         <text x="348" y="274" font-size="10" fill="#666666">
-          12%
+          13%
         </text>
         <text x="324" y="292" font-size="10" fill="#666666" text-anchor="end">
           JavaScript
         </text>
         <rect x="330" y="286" width="7" height="7" rx="3" ry="3" fill="#9be9a8"/>
-        <text x="343" y="292" font-size="10" fill="#666666">
-          7%
+        <text x="344" y="292" font-size="10" fill="#666666">
+          8%
         </text>
         <text x="324" y="310" font-size="10" fill="#666666" text-anchor="end">
           TOML
@@ -298,7 +298,7 @@
           HTML
         </text>
         <rect x="330" y="322" width="2" height="7" rx="3" ry="3" fill="#9be9a8"/>
-        <text x="338" y="328" font-size="10" fill="#666666">
+        <text x="339" y="328" font-size="10" fill="#666666">
           2%
         </text>
         <text x="324" y="346" font-size="10" fill="#666666" text-anchor="end">

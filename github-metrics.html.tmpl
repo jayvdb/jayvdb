@@ -1,7 +1,8 @@
 {{- $m := ds "m" -}}
 {{- $p := $m.plugins -}}
-{{- $u := $p.base.profile.user -}}
-{{- $r := $p.base.repository_summary -}}
+{{- $u := $m.user -}}
+{{- $c := $u.contributionsCollection -}}
+{{- $r := $m.computed.repositories -}}
 {{- define "n" }}{{ printf "%d" (conv.ToInt64 .) }}{{ end -}}
 {{- define "pct" }}{{ printf "%.1f%%" (math.Mul (conv.ToFloat64 .) 100) }}{{ end -}}
 {{- define "bytes" -}}
@@ -53,26 +54,27 @@ footer { margin-top: 2rem; font-size: .85rem; }
 </head>
 <body>
 <header>
-<img src="{{ $u.avatarURL }}" alt="">
+<img src="{{ $u.avatarUrl }}" alt="">
 <div>
 <h1>{{ $u.name | html }} <span class="muted">@{{ $u.login | html }}</span></h1>
 <div class="muted">Joined GitHub {{ (time.Parse time.RFC3339 $u.createdAt).Format "2 Jan 2006" }}
-{{- with $m.config.timezone.name }} · {{ . }}{{ end }} · {{ template "n" $u.followers }} followers · {{ template "n" $u.following }} following · {{ template "n" $u.organizations }} organizations</div>
+{{- with $m.config.timezone.name }} · {{ . }}{{ end }} · {{ template "n" $u.followers.totalCount }} followers · {{ template "n" $u.following.totalCount }} following · {{ template "n" $u.organizations.totalCount }} organizations</div>
 </div>
 </header>
 
 <h2>Activity</h2>
 <div class="grid">
-<div><span>Commits</span><b>{{ template "n" $u.commits }}</b></div>
-<div><span>Pull requests opened</span><b>{{ template "n" $u.pullRequestsOpened }}</b></div>
-<div><span>Pull requests reviewed</span><b>{{ template "n" $u.pullRequestsReviewed }}</b></div>
-<div><span>Issues opened</span><b>{{ template "n" $u.issuesOpened }}</b></div>
-<div><span>Issue comments</span><b>{{ template "n" $u.issueComments }}</b></div>
-<div><span>Discussions started</span><b>{{ template "n" $u.discussionsStarted }}</b></div>
-<div><span>Discussion comments</span><b>{{ template "n" $u.discussionsComments }}</b></div>
-<div><span>Discussion answers</span><b>{{ template "n" $u.discussionAnswers }}</b></div>
-<div><span>Contributed to</span><b>{{ template "n" $u.contributedTo }} repos</b></div>
-<div><span>Gists</span><b>{{ template "n" $u.gists }}</b></div>
+<div><span>Commits</span><b>{{ template "n" (math.Add $c.totalCommitContributions $c.restrictedContributionsCount) }}</b></div>
+<div><span>Pull requests opened</span><b>{{ template "n" $c.totalPullRequestContributions }}</b></div>
+<div><span>Pull requests reviewed</span><b>{{ template "n" $c.totalPullRequestReviewContributions }}</b></div>
+<div><span>Issues opened</span><b>{{ template "n" $c.totalIssueContributions }}</b></div>
+</div>
+
+<h2>Community</h2>
+<div class="grid">
+<div><span>Issue comments</span><b>{{ template "n" $u.issueComments.totalCount }}</b></div>
+<div><span>Contributed to (repositories)</span><b>{{ template "n" $u.repositoriesContributedTo.totalCount }}</b></div>
+<div><span>Starred</span><b>{{ template "n" $u.starredRepositories.totalCount }}</b></div>
 </div>
 
 <h2>Repositories</h2>
@@ -85,33 +87,30 @@ footer { margin-top: 2rem; font-size: .85rem; }
 <div><span>Deployments</span><b>{{ template "n" $r.deployments }}</b></div>
 <div><span>Open issues</span><b>{{ template "n" $r.issues }}</b></div>
 <div><span>Open pull requests</span><b>{{ template "n" $r.pullRequests }}</b></div>
-<div><span>Packages</span><b>{{ template "n" $r.packages }}</b></div>
-<div><span>Disk usage</span><b>{{ template "bytes" (math.Mul $r.diskUsage 1024) }}</b></div>
+<div><span>Packages</span><b>{{ template "n" $u.packages.totalCount }}</b></div>
+<div><span>Disk usage</span><b>{{ template "bytes" (math.Mul $u.repositories.totalDiskUsage 1024) }}</b></div>
 </div>
-{{- with $r.licensePreference }}
-<p class="muted">Licenses: {{ range $i, $l := . }}{{ if $i }}, {{ end }}{{ $l.name }} ({{ template "n" $l.count }}){{ end }}</p>
-{{- end }}
-
-{{- with $p.header.commit_calendar }}
-<h2>Contributions <span class="muted">({{ template "n" .totalContributions }} in the last year)</span></h2>
-<div class="cal">
-{{- range .weeks }}<div>{{ range .days }}<span style="background:{{ .color }}" title="{{ .date }}: {{ template "n" .contributionCount }}"></span>{{ end }}</div>{{ end }}
-</div>
+{{- with $m.computed.licenses.used }}
+<p class="muted">Licenses: {{ $i := 0 }}{{ range $name, $count := . }}{{ if $i }}, {{ end }}{{ $name }} ({{ template "n" $count }}){{ $i = 1 }}{{ end }}</p>
 {{- end }}
 
 {{- $iso := $p.isocalendar }}
-{{- if not $iso.skipped }}
-<p class="muted">Last {{ $iso.duration }}: {{ template "n" $iso.sum }} contributions · {{ printf "%.2f" (conv.ToFloat64 $iso.average) }}/day average · best day {{ template "n" $iso.max }} · streak {{ template "n" $iso.streak.current }} (max {{ template "n" $iso.streak.max }})</p>
+{{- if not (index $iso "skipped") }}
+<h2>Contributions <span class="muted">({{ template "n" $iso.sum }} in the last {{ $iso.duration }})</span></h2>
+<div class="cal">
+{{- range $iso.weeks }}{{ $w := . }}<div>{{ range $i, $d := .days }}<span style="background:{{ index $w.dayColors $i }}" title="week of {{ $w.firstDay }}: {{ template "n" $d }}"></span>{{ end }}</div>{{ end }}
+</div>
+<p class="muted">{{ printf "%.2f" (conv.ToFloat64 $iso.average) }}/day average · best day {{ template "n" $iso.max }} · streak {{ template "n" $iso.streak.current }} (max {{ template "n" $iso.streak.max }})</p>
 {{- end }}
 
 {{- $l := $p.languages }}
-{{- if not $l.skipped }}
+{{- if not (index $l "skipped") }}
 <h2>Most used languages <span class="muted">({{ template "n" $l.unique }} languages)</span></h2>
 {{ template "langs" $l.favorites }}
 {{- end }}
 
 {{- $lr := index $p "languages.recent" }}
-{{- if and $lr (not $lr.skipped) }}
+{{- if and $lr (not (index $lr "skipped")) }}
 <h2>Recently used languages <span class="muted">({{ template "n" $lr.commits }} commits, {{ template "n" $lr.files }} files, last {{ template "n" $lr.days }} days)</span></h2>
 {{ template "langs" $lr.favorites }}
 {{- with $lr.repos }}
@@ -120,7 +119,7 @@ footer { margin-top: 2rem; font-size: .85rem; }
 {{- end }}
 
 {{- $h := $p.habits }}
-{{- if not $h.skipped }}
+{{- if not (index $h "skipped") }}
 <h2>Habits <span class="muted">(last {{ template "n" $h.days }} days, {{ template "n" $h.from }} events)</span></h2>
 <div class="grid">
 <div><span>Commits per day</span><b>{{ printf "%.1f" (conv.ToFloat64 $h.facts.commitsPerDay) }}</b></div>
@@ -138,20 +137,26 @@ footer { margin-top: 2rem; font-size: .85rem; }
 {{- end }}
 
 {{- $n := $p.notable }}
-{{- if and (not $n.skipped) $n.list }}
+{{- if and (not (index $n "skipped")) $n.list }}
 <h2>Notable contributions</h2>
 <table>
-<thead><tr><th>Repository</th><th class="num">Stars</th><th class="num">Forks</th><th class="num">My commits</th><th class="num">Share</th><th class="num">Total commits</th><th class="num">PRs</th><th class="num">Issues</th></tr></thead>
+<thead><tr><th>Repository</th><th class="num">Stars</th><th class="num">Forks</th><th class="num">Commits</th><th class="num">PRs</th><th class="num">Issues</th><th>Mine</th></tr></thead>
 <tbody>
-{{- range $n.list }}
-<tr><td><a href="https://github.com/{{ .repo }}">{{ .repo }}</a>{{ if index . "maintainer" }} <span class="rank rank-S" title="maintainer">M</span>{{ end }}{{ with index . "description" }}<br><span class="muted">{{ . | html }}</span>{{ end }}</td><td class="num">{{ template "n" (index . "stargazerCount") }}</td><td class="num">{{ template "n" (index . "forkCount") }}</td><td class="num">{{ with index . "commits" }}{{ template "n" . }}{{ else }}–{{ end }}</td><td class="num">{{ with index . "percentage" }}{{ template "pct" . }}{{ else }}–{{ end }}</td><td class="num">{{ template "n" (index . "history") }}</td><td class="num">{{ with index . "userPulls" }}{{ template "n" . }} / {{ end }}{{ template "n" (index . "pulls") }}</td><td class="num">{{ with index . "userIssues" }}{{ template "n" . }} / {{ end }}{{ template "n" (index . "issues") }}</td></tr>
+{{- range $n.list }}{{ $h := printf "https://github.com/%s" .repo }}
+<tr><td><a href="{{ $h }}">{{ .repo }}</a>{{ with index . "description" }}<br><span class="muted">{{ . | html }}</span>{{ end }}</td><td class="num">{{ template "n" (conv.Default 0 (index . "stargazerCount")) }}</td><td class="num">{{ template "n" (conv.Default 0 (index . "forkCount")) }}</td><td class="num">{{ template "n" (conv.Default 0 (index . "commits")) }}</td><td class="num">{{ template "n" (conv.Default 0 (index . "pulls")) }}</td><td class="num">{{ template "n" (conv.Default 0 (index . "issues")) }}</td><td><a href="{{ $h }}/commits?author={{ $u.login }}">commits</a> · <a href="{{ $h }}/pulls?q=is%3Apr+author%3A{{ $u.login }}">PRs</a> · <a href="{{ $h }}/issues?q=is%3Aissue+author%3A{{ $u.login }}">issues</a></td></tr>
 {{- end }}
 </tbody>
 </table>
 {{- end }}
 
+{{- $sg := $p.stargazers }}
+{{- if and $sg (not (index $sg "skipped")) }}
+<h2>Stargazers <span class="muted">({{ template "n" $r.stargazers }})</span></h2>
+<img src="stargazers.svg" alt="Stargazers over time and world map" style="max-width:100%">
+{{- end }}
+
 {{- $a := $p.achievements }}
-{{- if and (not $a.skipped) $a.list }}
+{{- if and (not (index $a "skipped")) $a.list }}
 <h2>Achievements</h2>
 <table>
 <tbody>
@@ -164,9 +169,9 @@ footer { margin-top: 2rem; font-size: .85rem; }
 
 {{- with $m.errors }}
 <h2>Errors</h2>
-<ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+<ul>{{ range . }}<li>{{ with index . "error" }}{{ . | html }}{{ end }}</li>{{ end }}</ul>
 {{- end }}
 
-<footer class="muted">Generated from github-metrics.json by <a href="https://github.com/jayvdb/github-metrics">jayvdb/github-metrics</a> and gomplate.</footer>
+<footer class="muted">Generated from github-metrics.yaml by <a href="https://github.com/mjun0812/github-metrics">mjun0812/github-metrics</a> and gomplate.</footer>
 </body>
 </html>

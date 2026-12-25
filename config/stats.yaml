@@ -1,0 +1,20 @@
+---
+user: jayvdb
+output_action: none
+notice_releases: false
+filename: stats.svg
+config_timezone: Etc/UTC
+template: classic
+config_output: svg
+chrome_header: true
+chrome_activity: true
+chrome_community: true
+chrome_repositories: true
+base_indepth: true
+repositories_skipped:
+  - jayvdb/jayvdb.github.io
+  - jayvdb/wyam-test
+  - jayvdb/pywikibot-osx-wheels
+  - jayvdb/pe-id-en
+  - jayvdb/emplace-data
+  - jayvdb/my-ci-test

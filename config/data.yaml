@@ -1,0 +1,55 @@
+---
+user: jayvdb
+output_action: none
+notice_releases: false
+filename: github-metrics.yaml
+combined: true
+config_output: yaml
+plugins_errors_fatal: true
+template: classic
+chrome_header: true
+chrome_activity: true
+chrome_community: true
+chrome_repositories: true
+chrome_metadata: true
+base_indepth: true
+repositories_skipped:
+  - jayvdb/jayvdb.github.io
+  - jayvdb/wyam-test
+  - jayvdb/pywikibot-osx-wheels
+  - jayvdb/pe-id-en
+  - jayvdb/emplace-data
+  - jayvdb/my-ci-test
+config_timezone: Australia/Perth
+plugin_activity_visibility: public
+plugin_habits: true
+plugin_habits_days: 14
+plugin_habits_facts: true
+plugin_habits_charts: true
+plugin_habits_from: 200
+plugin_isocalendar: true
+plugin_isocalendar_duration: half-year
+plugin_languages: true
+plugin_languages_categories: markup, programming, data, prose
+plugin_languages_details: bytes-size, percentage
+plugin_languages_colors: github
+plugin_languages_limit: 8
+plugin_languages_recent_categories: programming
+plugin_languages_recent_days: 30
+plugin_languages_recent_load: 300
+plugin_languages_sections: most-used, recently-used
+plugin_languages_threshold: 0%
+plugin_achievements: true
+plugin_achievements_display: compact
+plugin_notable: true
+plugin_notable_repositories: true
+plugin_notable_from: all
+plugin_notable_filter: stars:>50
+plugin_notable_indepth: true
+plugin_notable_limit: 0
+plugin_notable_skipped:
+  - franklin-ai/*
+plugin_notable_types: commit, issue, pull_request
+plugin_stargazers: true
+plugin_stargazers_days: 90
+plugin_stargazers_worldmap: true

@@ -1,0 +1,1981 @@
+account: user
+computed:
+  commits: 0
+  licenses:
+    favorite: MIT
+    used:
+      Apache-2.0: 5
+      GNU AGPLv3: 1
+      GNU LGPLv3: 2
+      MIT: 33
+      Other: 2
+  repositories:
+    count: 89
+    deployments: 52
+    forked: 0
+    forks: 64
+    issues: 302
+    languages: {}
+    pullRequests: 88
+    releases: 53
+    stargazers: 162
+    watchers: 15
+  uniqueStargazers:
+    complete:
+      jayvdb/.dotfiles: []
+      jayvdb/AppVeyor-Bower: []
+      jayvdb/LoklakAndroidApp: []
+      jayvdb/Monark: []
+      jayvdb/SunQA: []
+      jayvdb/Transarietmator: []
+      jayvdb/alcazar: []
+      jayvdb/angular5-Table: []
+      jayvdb/anyhttp: []
+      jayvdb/apalis-dep-problem:
+        - Game77ok
+      jayvdb/bibutils:
+        - lowrie-fs
+      jayvdb/bibutils-archive:
+        - zmughal
+      jayvdb/checkon: []
+      jayvdb/chuggle: []
+      jayvdb/citeproc-test: []
+      jayvdb/click-alias: []
+      jayvdb/coala_community: []
+      jayvdb/configfactory: []
+      jayvdb/coverage_config_reload_plugin: []
+      jayvdb/coverage_env_plugin: []
+      jayvdb/crosslink:
+        - hizkifw
+        - iNTELIex
+        - pombredanne
+        - vriyashartama
+      jayvdb/csl-data: []
+      jayvdb/cv: []
+      jayvdb/cx_oracle:
+        - DonaldWhyte
+      jayvdb/dataeng-handbook: []
+      jayvdb/desynt:
+        - SeshatCZ
+        - nick42d
+      jayvdb/django-dunder:
+        - Rip9958
+        - nschlemm
+      jayvdb/django-toxini: []
+      jayvdb/djsommo: []
+      jayvdb/dns-cache:
+        - 00mjk
+        - Natgho
+        - PrajwalM2212
+        - Th3Tr1ckst3r
+        - alexandreio
+        - bbkgh
+        - chenkai2
+        - dingyaguang117
+        - dkapt
+        - fiag
+        - htaghizadeh
+        - mehrdadrad
+        - mmrose
+        - nschlemm
+        - ofirule
+        - raninho
+        - rudyryk
+        - ryuichi1208
+        - shelld3v
+        - snellejelle99
+        - syucream
+        - windylcx
+      jayvdb/dsi-pres: []
+      jayvdb/emplace-data: []
+      jayvdb/env-tool: []
+      jayvdb/era_data:
+        - arynull
+      jayvdb/flake8-format-ansi:
+        - reduxionist
+        - sveetch
+      jayvdb/flake8-putty:
+        - EvgeneOskin
+        - Harut
+        - Jackneill
+        - JelteF
+        - Monal5031
+        - RJ722
+        - Suor
+        - The-Compiler
+        - akurtz-penguin
+        - aleccool213
+        - alikins
+        - bittner
+        - blinskey
+        - darvid
+        - davidism
+        - ddddavidmartin
+        - djm
+        - draganHR
+        - eLRuLL
+        - fjsj
+        - hackrole
+        - hasBobby
+        - joegnis
+        - liammonahan
+        - luzfcb
+        - mostafahussein
+        - omriharel
+        - playpauseandstop
+        - primordialstew
+        - reduxionist
+        - rpdelaney
+        - sirbrillig
+        - st4lk
+        - strokirk
+        - thnee
+        - uhbif19
+        - webartifex
+      jayvdb/flake8-putty-globre: []
+      jayvdb/frustum: []
+      jayvdb/gcloud-utils:
+        - Authentiksolid
+      jayvdb/git-get: []
+      jayvdb/gitpy: []
+      jayvdb/gotype: []
+      jayvdb/hformat: []
+      jayvdb/https-everywhere-py:
+        - 00mjk
+        - HorridModz
+        - InfraredReactivePACN
+        - KOLANICH
+        - PrajwalM2212
+        - TonicBoomerKewl
+        - dkapt
+        - jefftriplett
+        - m040601
+        - nschlemm
+        - pipboy96
+      jayvdb/jayvdb:
+        - Emil9405
+        - Umerjamshaid
+        - anb2473
+        - gaocegege
+        - joshshipton
+        - jrzvnn
+        - leovido
+        - missAnneThorpe
+        - ulviyya889
+      jayvdb/jayvdb.github.io: []
+      jayvdb/jekyll-incremental: []
+      jayvdb/jekyll-netlify:
+        - 1ALLYKATZ
+        - Makman2
+        - Potherca
+        - adamstddrd
+        - bandithijo
+        - bradyv
+        - danielwarnersmith
+        - deconstructions
+        - denisse-dev
+        - ff6347
+        - frenck
+        - jonaseltes
+        - kostrse
+        - naveenkumarsangi
+        - pamungkaski
+        - petealbertson
+        - sionta
+        - sks444
+        - xplosionmind
+      jayvdb/jsonlib2: []
+      jayvdb/later: []
+      jayvdb/lets_find_up:
+        - SoonIter
+        - hyfdev
+        - jcreamer898
+        - mrcjkb
+        - ulivz
+      jayvdb/loklak_wok_android: []
+      jayvdb/meteoris2: []
+      jayvdb/my-ci-test: []
+      jayvdb/my-gitbook-test: []
+      jayvdb/nose3:
+        - embray
+        - nikolas
+        - zhiyiyu
+      jayvdb/patches: []
+      jayvdb/pe-id: []
+      jayvdb/pe-id-en: []
+      jayvdb/pep257-rs:
+        - dillondesilva
+        - joaommartins
+        - nick42d
+      jayvdb/plsql_event_register: []
+      jayvdb/plstok:
+        - h4ck3rm1k3
+      jayvdb/pubfind: []
+      jayvdb/pubpdf: []
+      jayvdb/pymemento: []
+      jayvdb/pypidb:
+        - 00mjk
+        - PrajwalM2212
+        - amotl
+        - andriyor
+        - emilkarlen
+        - hugovk
+        - jpic
+        - neomafo88
+        - notoriaga
+        - nschlemm
+        - pombredanne
+        - raratiru
+        - ridenorth
+      jayvdb/python3-libclang: []
+      jayvdb/pywikibot-osx: []
+      jayvdb/pywikibot-osx-wheels:
+        - vmnet04
+      jayvdb/pywikibot-wine: []
+      jayvdb/reportbug: []
+      jayvdb/requests_issue_3287: []
+      jayvdb/smtfe: []
+      jayvdb/sphinx-epytext:
+        - 5j9
+        - FabriceBoyer
+        - Gabriel-Goes
+        - RansSelected
+        - barneygale
+        - jhermann
+        - reduxionist
+        - ricordisamoa
+        - toinbis
+        - vargas
+      jayvdb/sre-tools:
+        - KOLANICH
+        - dkapt
+        - hemangsk
+        - pombredanne
+      jayvdb/test-runner: []
+      jayvdb/tox-add-factor:
+        - griels
+        - refeed
+      jayvdb/tox-backticks:
+        - 00mjk
+        - Anvil
+        - Jajauma
+        - axelfauvel
+        - jhermann
+      jayvdb/tox-constraints: []
+      jayvdb/travis_log_fetch:
+        - nickvandewiele
+      jayvdb/travis_log_parser_wip: []
+      jayvdb/urllib4: []
+      jayvdb/utils: []
+      jayvdb/wyam-test: []
+      private repository: []
+    count: 145
+    incomplete: {}
+  uniqueWatchers:
+    complete:
+      jayvdb/.dotfiles: []
+      jayvdb/AppVeyor-Bower: []
+      jayvdb/LoklakAndroidApp: []
+      jayvdb/Monark: []
+      jayvdb/SunQA: []
+      jayvdb/Transarietmator: []
+      jayvdb/alcazar: []
+      jayvdb/angular5-Table: []
+      jayvdb/anyhttp: []
+      jayvdb/apalis-dep-problem: []
+      jayvdb/bibutils: []
+      jayvdb/bibutils-archive: []
+      jayvdb/checkon: []
+      jayvdb/chuggle: []
+      jayvdb/citeproc-test: []
+      jayvdb/click-alias: []
+      jayvdb/coala_community: []
+      jayvdb/configfactory: []
+      jayvdb/coverage_config_reload_plugin: []
+      jayvdb/coverage_env_plugin: []
+      jayvdb/crosslink:
+        - iNTELIex
+      jayvdb/csl-data: []
+      jayvdb/cv: []
+      jayvdb/cx_oracle: []
+      jayvdb/dataeng-handbook: []
+      jayvdb/desynt:
+        - SeshatCZ
+      jayvdb/django-dunder:
+        - Rip9958
+      jayvdb/django-toxini: []
+      jayvdb/djsommo: []
+      jayvdb/dns-cache: []
+      jayvdb/dsi-pres: []
+      jayvdb/emplace-data: []
+      jayvdb/env-tool: []
+      jayvdb/era_data: []
+      jayvdb/flake8-format-ansi: []
+      jayvdb/flake8-putty:
+        - The-Compiler
+      jayvdb/flake8-putty-globre: []
+      jayvdb/frustum: []
+      jayvdb/gcloud-utils: []
+      jayvdb/git-get: []
+      jayvdb/gitpy: []
+      jayvdb/gotype: []
+      jayvdb/hformat: []
+      jayvdb/https-everywhere-py:
+        - rusrushal13
+      jayvdb/jayvdb:
+        - braportillo038
+      jayvdb/jayvdb.github.io: []
+      jayvdb/jekyll-incremental: []
+      jayvdb/jekyll-netlify:
+        - bekicot
+        - xplosionmind
+      jayvdb/jsonlib2: []
+      jayvdb/later: []
+      jayvdb/lets_find_up: []
+      jayvdb/loklak_wok_android: []
+      jayvdb/meteoris2: []
+      jayvdb/my-ci-test: []
+      jayvdb/my-gitbook-test: []
+      jayvdb/nose3: []
+      jayvdb/patches: []
+      jayvdb/pe-id:
+        - gombang
+      jayvdb/pe-id-en: []
+      jayvdb/pep257-rs: []
+      jayvdb/plsql_event_register: []
+      jayvdb/plstok: []
+      jayvdb/pubfind: []
+      jayvdb/pubpdf: []
+      jayvdb/pymemento: []
+      jayvdb/pypidb:
+        - ridenorth
+      jayvdb/python3-libclang: []
+      jayvdb/pywikibot-osx: []
+      jayvdb/pywikibot-osx-wheels: []
+      jayvdb/pywikibot-wine: []
+      jayvdb/reportbug: []
+      jayvdb/requests_issue_3287: []
+      jayvdb/smtfe: []
+      jayvdb/sphinx-epytext:
+        - Universebenzene
+        - ricordisamoa
+      jayvdb/sre-tools: []
+      jayvdb/test-runner: []
+      jayvdb/tox-add-factor: []
+      jayvdb/tox-backticks:
+        - 00mjk
+        - elromanos
+      jayvdb/tox-constraints: []
+      jayvdb/travis_log_fetch: []
+      jayvdb/travis_log_parser_wip: []
+      jayvdb/urllib4: []
+      jayvdb/utils: []
+      jayvdb/wyam-test:
+        - riouwa
+      private repository: []
+    count: 15
+    incomplete: {}
+config:
+  animations: true
+  base64: true
+  datetimeLocale:
+    error: null
+    name: en-001
+  debugFlags: null
+  display: regular
+  timezone:
+    error: null
+    name: Australia/Perth
+errors: []
+plugins:
+  achievements:
+    display: compact
+    list:
+      - description: Opened 3588 pull requests
+        icon: git-pull-request
+        id: contributor
+        rank: S
+        title: Contributor
+        value: 3588
+      - description: Forked 1610 public repositories
+        icon: repo-forked
+        id: forker
+        rank: S
+        title: Forker
+        value: 1610
+      - description: Registered 18 years ago
+        icon: calendar
+        id: member
+        rank: S
+        title: Member
+        value: 18
+      - description: Has used 24 programming languages across owned repositories
+        icon: code-square
+        id: polyglot
+        rank: S
+        title: Polyglot
+        value: 24
+      - description: Reviewed 2461 pull requests
+        icon: eye
+        id: reviewer
+        rank: S
+        title: Reviewer
+        value: 2461
+      - description: Starred 2335 repositories
+        icon: star
+        id: stargazer
+        rank: S
+        title: Stargazer
+        value: 2335
+      - description: Member of 25 organizations
+        icon: organization
+        id: worker
+        rank: S
+        title: Worker
+        value: 25
+      - description: Published 89 public repositories
+        icon: repo
+        id: developer
+        rank: A
+        title: Developer
+        value: 89
+      - description: Followed by 602 users
+        icon: people
+        id: influencer
+        rank: A
+        title: Influencer
+        value: 602
+      - description: Following 336 users
+        icon: person-add
+        id: follower
+        rank: B
+        title: Follower
+        value: 336
+      - description: Published 31 gists
+        icon: code
+        id: gister
+        rank: B
+        title: Gister
+        value: 31
+      - description: Started or commented on 154 discussions
+        icon: comment-discussion
+        id: chatter
+        rank: C
+        title: Chatter
+        value: 154
+      - description: Performed 52 deployments across owned repositories
+        icon: rocket
+        id: deployer
+        rank: C
+        title: Deployer
+        value: 52
+      - description: Marked as answer on 3 discussions
+        icon: comment
+        id: helper
+        rank: C
+        title: Helper
+        value: 3
+      - description: Most forked repository has 8 forks
+        icon: repo-forked
+        id: inspirer
+        rank: C
+        title: Inspirer
+        value: 8
+      - description: Most popular repository has 37 stars
+        icon: tools
+        id: maintainer
+        rank: C
+        title: Maintainer
+        value: 37
+    ranks:
+      chatter: C
+      contributor: S
+      deployer: C
+      developer: A
+      follower: B
+      forker: S
+      gister: B
+      helper: C
+      influencer: A
+      inspirer: C
+      maintainer: C
+      member: S
+      packager: X
+      polyglot: S
+      reviewer: S
+      sponsor: X
+      stargazer: S
+      worker: S
+  habits:
+    charts:
+      days:
+        - 8
+        - 5
+        - 7
+        - 6
+        - 18
+        - 9
+        - 5
+      hours:
+        - 0
+        - 0
+        - 0
+        - 0
+        - 0
+        - 3
+        - 7
+        - 0
+        - 5
+        - 6
+        - 5
+        - 2
+        - 6
+        - 5
+        - 2
+        - 2
+        - 2
+        - 4
+        - 6
+        - 0
+        - 0
+        - 2
+        - 1
+        - 0
+    chartsEnabled: true
+    days: 14
+    facts:
+      charsPerLine: 0
+      commitsPerDay: 4.142857142857143
+      indentStyle: spaces
+      linesPerCommit: 0
+    factsEnabled: true
+    from: 200
+    linguist:
+      available: true
+      ordered:
+        - name: Go
+          share: 0.5245365405830755
+        - name: Dart
+          share: 0.1757597031391034
+        - name: Markdown
+          share: 0.06724501053053857
+        - name: TSV
+          share: 0.050052845559815776
+        - name: YAML
+          share: 0.04995255471636978
+        - name: XML
+          share: 0.046014210441048274
+        - name: SVG
+          share: 0.025635882520848922
+        - name: TOML
+          share: 0.0169105791410475
+    trim: false
+  isocalendar:
+    average: 3.027624309392265
+    duration: half-year
+    max: 25
+    streak:
+      current: 39
+      max: 39
+    sum: 548
+    weeks:
+      - dayColors:
+          - '#40c463'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#ebedf0'
+          - '#40c463'
+          - '#40c463'
+        days:
+          - 4
+          - 2
+          - 2
+          - 1
+          - 0
+          - 3
+          - 5
+        firstDay: "2026-06-28"
+      - dayColors:
+          - '#9be9a8'
+          - '#ebedf0'
+          - '#9be9a8'
+          - '#40c463'
+          - '#9be9a8'
+          - '#ebedf0'
+          - '#9be9a8'
+        days:
+          - 1
+          - 0
+          - 2
+          - 4
+          - 1
+          - 0
+          - 2
+        firstDay: "2026-07-05"
+      - dayColors:
+          - '#40c463'
+          - '#216e39'
+          - '#40c463'
+          - '#40c463'
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#9be9a8'
+        days:
+          - 5
+          - 8
+          - 4
+          - 4
+          - 0
+          - 0
+          - 2
+        firstDay: "2026-07-12"
+      - dayColors:
+          - '#ebedf0'
+          - '#40c463'
+          - '#216e39'
+          - '#216e39'
+          - '#216e39'
+          - '#ebedf0'
+          - '#40c463'
+        days:
+          - 0
+          - 4
+          - 10
+          - 9
+          - 8
+          - 0
+          - 4
+        firstDay: "2026-07-19"
+      - dayColors:
+          - '#9be9a8'
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#9be9a8'
+          - '#ebedf0'
+        days:
+          - 1
+          - 0
+          - 0
+          - 0
+          - 0
+          - 1
+          - 0
+        firstDay: "2026-07-26"
+      - dayColors:
+          - '#ebedf0'
+          - '#40c463'
+          - '#30a14e'
+          - '#9be9a8'
+          - '#40c463'
+          - '#40c463'
+          - '#40c463'
+        days:
+          - 0
+          - 2
+          - 4
+          - 1
+          - 3
+          - 2
+          - 2
+        firstDay: "2026-08-02"
+      - dayColors:
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#40c463'
+          - '#40c463'
+        days:
+          - 0
+          - 0
+          - 0
+          - 1
+          - 1
+          - 3
+          - 3
+        firstDay: "2026-08-09"
+      - dayColors:
+          - '#ebedf0'
+          - '#40c463'
+          - '#40c463'
+          - '#216e39'
+          - '#9be9a8'
+          - '#ebedf0'
+          - '#ebedf0'
+        days:
+          - 0
+          - 2
+          - 2
+          - 7
+          - 1
+          - 0
+          - 0
+        firstDay: "2026-08-16"
+      - dayColors:
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#ebedf0'
+        days:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 0
+          - 0
+          - 0
+        firstDay: "2026-08-23"
+      - dayColors:
+          - '#ebedf0'
+          - '#9be9a8'
+          - '#ebedf0'
+          - '#40c463'
+          - '#216e39'
+          - '#ebedf0'
+          - '#ebedf0'
+        days:
+          - 0
+          - 1
+          - 0
+          - 2
+          - 4
+          - 0
+          - 0
+        firstDay: "2026-08-30"
+      - dayColors:
+          - '#40c463'
+          - '#40c463'
+          - '#216e39'
+          - '#40c463'
+          - '#40c463'
+          - '#9be9a8'
+          - '#ebedf0'
+        days:
+          - 2
+          - 2
+          - 5
+          - 2
+          - 2
+          - 1
+          - 0
+        firstDay: "2026-09-06"
+      - dayColors:
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#40c463'
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#9be9a8'
+          - '#ebedf0'
+        days:
+          - 0
+          - 0
+          - 2
+          - 0
+          - 0
+          - 1
+          - 0
+        firstDay: "2026-09-13"
+      - dayColors:
+          - '#ebedf0'
+          - '#40c463'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#40c463'
+          - '#ebedf0'
+          - '#ebedf0'
+        days:
+          - 0
+          - 2
+          - 1
+          - 1
+          - 3
+          - 0
+          - 0
+        firstDay: "2026-09-20"
+      - dayColors:
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#40c463'
+          - '#216e39'
+          - '#40c463'
+          - '#40c463'
+        days:
+          - 0
+          - 0
+          - 0
+          - 3
+          - 6
+          - 2
+          - 2
+        firstDay: "2026-09-27"
+      - dayColors:
+          - '#40c463'
+          - '#9be9a8'
+          - '#40c463'
+          - '#40c463'
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#ebedf0'
+        days:
+          - 3
+          - 1
+          - 2
+          - 3
+          - 0
+          - 0
+          - 0
+        firstDay: "2026-10-04"
+      - dayColors:
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#ebedf0'
+          - '#216e39'
+          - '#216e39'
+          - '#40c463'
+        days:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 5
+          - 5
+          - 3
+        firstDay: "2026-10-11"
+      - dayColors:
+          - '#9be9a8'
+          - '#40c463'
+          - '#9be9a8'
+          - '#40c463'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#9be9a8'
+        days:
+          - 1
+          - 4
+          - 2
+          - 3
+          - 2
+          - 1
+          - 1
+        firstDay: "2026-10-18"
+      - dayColors:
+          - '#ebedf0'
+          - '#40c463'
+          - '#40c463'
+          - '#40c463'
+          - '#9be9a8'
+          - '#40c463'
+          - '#40c463'
+        days:
+          - 0
+          - 3
+          - 3
+          - 3
+          - 1
+          - 4
+          - 4
+        firstDay: "2026-10-25"
+      - dayColors:
+          - '#30a14e'
+          - '#216e39'
+          - '#40c463'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#40c463'
+          - '#9be9a8'
+        days:
+          - 5
+          - 8
+          - 3
+          - 1
+          - 2
+          - 4
+          - 2
+        firstDay: "2026-11-01"
+      - dayColors:
+          - '#40c463'
+          - '#216e39'
+          - '#30a14e'
+          - '#40c463'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#216e39'
+        days:
+          - 3
+          - 8
+          - 5
+          - 4
+          - 1
+          - 2
+          - 9
+        firstDay: "2026-11-08"
+      - dayColors:
+          - '#9be9a8'
+          - '#ebedf0'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#9be9a8'
+        days:
+          - 3
+          - 0
+          - 2
+          - 6
+          - 4
+          - 4
+          - 2
+        firstDay: "2026-11-15"
+      - dayColors:
+          - '#30a14e'
+          - '#30a14e'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#9be9a8'
+        days:
+          - 17
+          - 15
+          - 1
+          - 4
+          - 5
+          - 3
+          - 2
+        firstDay: "2026-11-22"
+      - dayColors:
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#30a14e'
+          - '#9be9a8'
+        days:
+          - 2
+          - 4
+          - 2
+          - 3
+          - 2
+          - 13
+          - 1
+        firstDay: "2026-11-29"
+      - dayColors:
+          - '#9be9a8'
+          - '#30a14e'
+          - '#9be9a8'
+          - '#40c463'
+          - '#30a14e'
+          - '#216e39'
+          - '#40c463'
+        days:
+          - 1
+          - 16
+          - 6
+          - 7
+          - 14
+          - 25
+          - 10
+        firstDay: "2026-12-06"
+      - dayColors:
+          - '#216e39'
+          - '#216e39'
+          - '#216e39'
+          - '#30a14e'
+          - '#30a14e'
+          - '#40c463'
+          - '#9be9a8'
+        days:
+          - 13
+          - 15
+          - 14
+          - 11
+          - 8
+          - 7
+          - 2
+        firstDay: "2026-12-13"
+      - dayColors:
+          - '#216e39'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#9be9a8'
+          - '#40c463'
+          - '#ebedf0'
+        days:
+          - 12
+          - 3
+          - 2
+          - 3
+          - 3
+          - 5
+          - 0
+        firstDay: "2026-12-20"
+  languages:
+    colors:
+      C: '#555555'
+      CSS: '#663399'
+      HTML: '#e34c26'
+      Java: '#b07219'
+      JavaScript: '#f1e05a'
+      Other: '#cccccc'
+      PHP: '#4F5D95'
+      Python: '#3572A5'
+      Rust: '#dea584'
+    details:
+      - bytes-size
+      - percentage
+    favorites:
+      - color: '#555555'
+        count: 5
+        name: C
+        size: 4268262
+        value: 0.29666159425940836
+      - color: '#3572A5'
+        count: 49
+        name: Python
+        size: 3958504
+        value: 0.2751321515694784
+      - color: '#e34c26'
+        count: 11
+        name: HTML
+        size: 2908034
+        value: 0.20212020785054066
+      - color: '#4F5D95'
+        count: 1
+        name: PHP
+        size: 2123675
+        value: 0.14760406254087707
+      - color: '#dea584'
+        count: 7
+        name: Rust
+        size: 393405
+        value: 0.027343249896473684
+      - color: '#b07219'
+        count: 2
+        name: Java
+        size: 286298
+        value: 0.019898877133896677
+      - color: '#f1e05a'
+        count: 5
+        name: JavaScript
+        size: 177585
+        value: 0.012342880829845271
+      - color: '#663399'
+        count: 6
+        name: CSS
+        size: 62098
+        value: 0.004316063934294742
+    mode: user
+    mostly:
+      color: '#555555'
+      count: 5
+      name: C
+      size: 4268262
+      value: 0.29666159425940836
+    other:
+      color: '#cccccc'
+      count: 0
+      name: Other
+      size: 0
+      value: 0
+    sections:
+      - most-used
+      - recently-used
+    unique: 22
+  languages.recent:
+    commits: 209
+    days: 30
+    favorites:
+      - color: '#00ADD8'
+        count: 3184
+        name: Go
+        size: 201234
+        value: 0.7919075371980182
+      - color: '#00B4AB'
+        count: 402
+        name: Dart
+        size: 45565
+        value: 0.179309992011428
+      - color: '#7d9199'
+        count: 33
+        name: Open Policy Agent
+        size: 4280
+        value: 0.016842900599339662
+      - color: '#89e051'
+        count: 27
+        name: Shell
+        size: 1511
+        value: 0.0059461735527108015
+      - color: '#384d54'
+        count: 9
+        name: Dockerfile
+        size: 595
+        value: 0.0023414780038801637
+      - color: '#427819'
+        count: 21
+        name: Makefile
+        size: 550
+        value: 0.0021643914321581342
+      - color: '#DA3434'
+        count: 2
+        name: CMake
+        size: 176
+        value: 0.000692605258290603
+      - color: '#A97BFF'
+        count: 2
+        name: Kotlin
+        size: 61
+        value: 0.00024005068611208398
+    files: 6416
+    latest: 13
+    load: 84
+    other:
+      color: '#cccccc'
+      count: 0
+      name: Other
+      size: 0
+      value: 0
+    repos:
+      - edge-toolkit/core
+      - jayvdb/github-metrics
+    total: 338204
+  notable:
+    list:
+      - avatar: https://avatars.githubusercontent.com/u/5148717?s=64&v=4
+        commits: 22773
+        description: Cross-platform Rust rewrite of the GNU coreutils
+        forkCount: 2309
+        indepth: true
+        issues: 4374
+        login: uutils
+        name: uutils/coreutils
+        organization: true
+        pulls: 12964
+        repo: uutils/coreutils
+        stargazerCount: 24546
+        title: uutils/coreutils
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/431461?s=64&v=4
+        commits: 5589
+        description: 'Web Application for the OpenHub Stack. '
+        forkCount: 61
+        indepth: true
+        issues: 26
+        login: blackducksoftware
+        name: blackducksoftware/ohloh-ui
+        organization: true
+        pulls: 1946
+        repo: blackducksoftware/ohloh-ui
+        stargazerCount: 130
+        title: blackducksoftware/ohloh-ui
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/63622?s=64&v=4
+        commits: 300
+        description: Open a path or URL with the system-defined program
+        forkCount: 63
+        indepth: true
+        issues: 51
+        login: Byron
+        name: Byron/open-rs
+        pulls: 83
+        repo: Byron/open-rs
+        stargazerCount: 406
+        title: Byron/open-rs
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/11668813?s=64&v=4
+        commits: 23740
+        description: The Z3 Theorem Prover
+        forkCount: 1774
+        indepth: true
+        issues: 6898
+        login: Z3Prover
+        name: Z3Prover/z3
+        organization: true
+        pulls: 3985
+        repo: Z3Prover/z3
+        stargazerCount: 13195
+        title: Z3Prover/z3
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/25397242?s=64&v=4
+        commits: 3732
+        description: Security advisory database for Rust crates published through crates.io
+        forkCount: 667
+        indepth: true
+        issues: 375
+        login: rustsec
+        name: rustsec/advisory-db
+        organization: true
+        pulls: 3419
+        repo: rustsec/advisory-db
+        stargazerCount: 1234
+        title: rustsec/advisory-db
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/42048915?s=64&v=4
+        commits: 17446
+        description: A modern runtime for JavaScript and TypeScript.
+        forkCount: 6651
+        indepth: true
+        issues: 15317
+        login: denoland
+        name: denoland/deno
+        organization: true
+        pulls: 20582
+        repo: denoland/deno
+        stargazerCount: 109081
+        title: denoland/deno
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/8213174?s=64&v=4
+        commits: 11784
+        description: A cross-platform, safe, pure-Rust graphics API.
+        forkCount: 1832
+        indepth: true
+        issues: 4172
+        login: gfx-rs
+        name: gfx-rs/wgpu
+        organization: true
+        pulls: 6890
+        repo: gfx-rs/wgpu
+        stargazerCount: 18920
+        title: gfx-rs/wgpu
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/87537212?s=64&v=4
+        commits: 3020
+        description: Rust Kubernetes client and controller runtime
+        forkCount: 432
+        indepth: true
+        issues: 697
+        login: kube-rs
+        name: kube-rs/kube
+        organization: true
+        pulls: 1337
+        repo: kube-rs/kube
+        stargazerCount: 3886
+        title: kube-rs/kube
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/20248544?s=64&v=4
+        commits: 105
+        description: Incomplete Redis client and server implementation using Tokio - for learning purposes only
+        forkCount: 590
+        indepth: true
+        issues: 42
+        login: tokio-rs
+        name: tokio-rs/mini-redis
+        organization: true
+        pulls: 118
+        repo: tokio-rs/mini-redis
+        stargazerCount: 4835
+        title: tokio-rs/mini-redis
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/174726?s=64&v=4
+        commits: 552
+        description: An ORM for Rust with a focus on simplicity and on writing Rust, not SQL
+        forkCount: 18
+        indepth: true
+        issues: 141
+        login: Electron100
+        name: Electron100/butane
+        pulls: 286
+        repo: Electron100/butane
+        stargazerCount: 160
+        title: Electron100/butane
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/103382112?s=64&v=4
+        commits: 1363
+        description: Transpiler of Python to many other languages
+        forkCount: 90
+        indepth: true
+        issues: 312
+        login: py2many
+        name: py2many/py2many
+        organization: true
+        pulls: 543
+        repo: py2many/py2many
+        stargazerCount: 1362
+        title: py2many/py2many
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/3299148?s=64&v=4
+        commits: 3152
+        description: AWS SDK for the Rust Programming Language
+        forkCount: 299
+        indepth: true
+        issues: 739
+        login: awslabs
+        name: awslabs/aws-sdk-rust
+        organization: true
+        pulls: 416
+        repo: awslabs/aws-sdk-rust
+        stargazerCount: 3363
+        title: awslabs/aws-sdk-rust
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/54040662?s=64&v=4
+        commits: 928
+        description: compiler from JSON Schema into idiomatic Rust types
+        forkCount: 128
+        indepth: true
+        issues: 197
+        login: oxidecomputer
+        name: oxidecomputer/typify
+        organization: true
+        pulls: 942
+        repo: oxidecomputer/typify
+        stargazerCount: 936
+        title: oxidecomputer/typify
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/26358664?s=64&u=7731e77f8a25e9bb6e4804345b7e288a58315b65&v=4
+        commits: 897
+        description: Simple, Fast, Code first and Compile time generated OpenAPI documentation for Rust
+        forkCount: 395
+        indepth: true
+        issues: 751
+        login: juhaku
+        name: juhaku/utoipa
+        pulls: 721
+        repo: juhaku/utoipa
+        stargazerCount: 4189
+        title: juhaku/utoipa
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/78454435?s=64&v=4
+        commits: 1261
+        description: MCAP is a modular, performant, and serialization-agnostic container file format, useful for pub/sub and robotics applications.
+        forkCount: 278
+        indepth: true
+        issues: 363
+        login: foxglove
+        name: foxglove/mcap
+        organization: true
+        pulls: 1475
+        repo: foxglove/mcap
+        stargazerCount: 1181
+        title: foxglove/mcap
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/114017360?s=64&v=4
+        commits: 4562
+        description: ⚡A CLI tool for code structural search, lint and rewriting. Written in Rust
+        forkCount: 560
+        indepth: true
+        issues: 790
+        login: ast-grep
+        name: ast-grep/ast-grep
+        organization: true
+        pulls: 2260
+        repo: ast-grep/ast-grep
+        stargazerCount: 17203
+        title: ast-grep/ast-grep
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/114017360?s=64&v=4
+        commits: 2139
+        description: Website for ast-grep!
+        forkCount: 88
+        indepth: true
+        issues: 153
+        login: ast-grep
+        name: ast-grep/ast-grep.github.io
+        organization: true
+        pulls: 962
+        repo: ast-grep/ast-grep.github.io
+        stargazerCount: 66
+        title: ast-grep/ast-grep.github.io
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/115571740?s=64&v=4
+        commits: 2604
+        description: Upgrade all the things
+        forkCount: 324
+        indepth: true
+        issues: 839
+        login: topgrade-rs
+        name: topgrade-rs/topgrade
+        organization: true
+        pulls: 1714
+        repo: topgrade-rs/topgrade
+        stargazerCount: 4952
+        title: topgrade-rs/topgrade
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/1036584?s=64&v=4
+        commits: 542
+        description: 'Effortless JS integration for rust '
+        forkCount: 57
+        indepth: true
+        issues: 65
+        login: rscarson
+        name: rscarson/rustyscript
+        pulls: 334
+        repo: rscarson/rustyscript
+        stargazerCount: 390
+        title: rscarson/rustyscript
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/47359?s=64&v=4
+        commits: 668
+        description: Rust object_store crate
+        forkCount: 260
+        indepth: true
+        issues: 569
+        login: apache
+        name: apache/arrow-rs-object-store
+        organization: true
+        pulls: 396
+        repo: apache/arrow-rs-object-store
+        stargazerCount: 345
+        title: apache/arrow-rs-object-store
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/25720743?s=64&v=4
+        commits: 495
+        description: Archived — ML Intern is no longer maintained. Continue with HuggingChat.
+        forkCount: 1183
+        indepth: true
+        issues: 56
+        login: huggingface
+        name: huggingface/ml-intern
+        organization: true
+        pulls: 304
+        repo: huggingface/ml-intern
+        stargazerCount: 10738
+        title: huggingface/ml-intern
+        type: owner
+      - avatar: https://avatars.githubusercontent.com/u/84428770?s=64&u=afc495d9d9c672ca82816d60f8d3b864ae699de5&v=4
+        commits: 47
+        description: A cargo build wrapper with a live, animated status view
+        forkCount: 2
+        indepth: true
+        issues: 4
+        login: romancitodev
+        name: romancitodev/cargo-pretty
+        pulls: 9
+        repo: romancitodev/cargo-pretty
+        stargazerCount: 314
+        title: romancitodev/cargo-pretty
+        type: owner
+  stargazers:
+    charts:
+      series:
+        - count: 162
+          date: "2026-09-27T00:00:00Z"
+        - count: 162
+          date: "2026-09-28T00:00:00Z"
+        - count: 162
+          date: "2026-09-29T00:00:00Z"
+        - count: 162
+          date: "2026-09-30T00:00:00Z"
+        - count: 162
+          date: "2026-10-01T00:00:00Z"
+        - count: 162
+          date: "2026-10-02T00:00:00Z"
+        - count: 162
+          date: "2026-10-03T00:00:00Z"
+        - count: 162
+          date: "2026-10-04T00:00:00Z"
+        - count: 162
+          date: "2026-10-05T00:00:00Z"
+        - count: 162
+          date: "2026-10-06T00:00:00Z"
+        - count: 162
+          date: "2026-10-07T00:00:00Z"
+        - count: 162
+          date: "2026-10-08T00:00:00Z"
+        - count: 162
+          date: "2026-10-09T00:00:00Z"
+        - count: 162
+          date: "2026-10-10T00:00:00Z"
+        - count: 162
+          date: "2026-10-11T00:00:00Z"
+        - count: 162
+          date: "2026-10-12T00:00:00Z"
+        - count: 162
+          date: "2026-10-13T00:00:00Z"
+        - count: 162
+          date: "2026-10-14T00:00:00Z"
+        - count: 162
+          date: "2026-10-15T00:00:00Z"
+        - count: 162
+          date: "2026-10-16T00:00:00Z"
+        - count: 162
+          date: "2026-10-17T00:00:00Z"
+        - count: 162
+          date: "2026-10-18T00:00:00Z"
+        - count: 162
+          date: "2026-10-19T00:00:00Z"
+        - count: 162
+          date: "2026-10-20T00:00:00Z"
+        - count: 162
+          date: "2026-10-21T00:00:00Z"
+        - count: 162
+          date: "2026-10-22T00:00:00Z"
+        - count: 162
+          date: "2026-10-23T00:00:00Z"
+        - count: 162
+          date: "2026-10-24T00:00:00Z"
+        - count: 162
+          date: "2026-10-25T00:00:00Z"
+        - count: 162
+          date: "2026-10-26T00:00:00Z"
+        - count: 162
+          date: "2026-10-27T00:00:00Z"
+        - count: 162
+          date: "2026-10-28T00:00:00Z"
+        - count: 162
+          date: "2026-10-29T00:00:00Z"
+        - count: 162
+          date: "2026-10-30T00:00:00Z"
+        - count: 162
+          date: "2026-10-31T00:00:00Z"
+        - count: 162
+          date: "2026-11-01T00:00:00Z"
+        - count: 162
+          date: "2026-11-02T00:00:00Z"
+        - count: 162
+          date: "2026-11-03T00:00:00Z"
+        - count: 162
+          date: "2026-11-04T00:00:00Z"
+        - count: 162
+          date: "2026-11-05T00:00:00Z"
+        - count: 162
+          date: "2026-11-06T00:00:00Z"
+        - count: 162
+          date: "2026-11-07T00:00:00Z"
+        - count: 162
+          date: "2026-11-08T00:00:00Z"
+        - count: 162
+          date: "2026-11-09T00:00:00Z"
+        - count: 162
+          date: "2026-11-10T00:00:00Z"
+        - count: 162
+          date: "2026-11-11T00:00:00Z"
+        - count: 162
+          date: "2026-11-12T00:00:00Z"
+        - count: 162
+          date: "2026-11-13T00:00:00Z"
+        - count: 162
+          date: "2026-11-14T00:00:00Z"
+        - count: 162
+          date: "2026-11-15T00:00:00Z"
+        - count: 162
+          date: "2026-11-16T00:00:00Z"
+        - count: 162
+          date: "2026-11-17T00:00:00Z"
+        - count: 162
+          date: "2026-11-18T00:00:00Z"
+        - count: 162
+          date: "2026-11-19T00:00:00Z"
+        - count: 162
+          date: "2026-11-20T00:00:00Z"
+        - count: 162
+          date: "2026-11-21T00:00:00Z"
+        - count: 162
+          date: "2026-11-22T00:00:00Z"
+        - count: 162
+          date: "2026-11-23T00:00:00Z"
+        - count: 162
+          date: "2026-11-24T00:00:00Z"
+        - count: 162
+          date: "2026-11-25T00:00:00Z"
+        - count: 162
+          date: "2026-11-26T00:00:00Z"
+        - count: 162
+          date: "2026-11-27T00:00:00Z"
+        - count: 162
+          date: "2026-11-28T00:00:00Z"
+        - count: 162
+          date: "2026-11-29T00:00:00Z"
+        - count: 162
+          date: "2026-11-30T00:00:00Z"
+        - count: 162
+          date: "2026-12-01T00:00:00Z"
+        - count: 162
+          date: "2026-12-02T00:00:00Z"
+        - count: 162
+          date: "2026-12-03T00:00:00Z"
+        - count: 162
+          date: "2026-12-04T00:00:00Z"
+        - count: 162
+          date: "2026-12-05T00:00:00Z"
+        - count: 162
+          date: "2026-12-06T00:00:00Z"
+        - count: 162
+          date: "2026-12-07T00:00:00Z"
+        - count: 162
+          date: "2026-12-08T00:00:00Z"
+        - count: 163
+          date: "2026-12-09T00:00:00Z"
+          new: 1
+        - count: 163
+          date: "2026-12-10T00:00:00Z"
+        - count: 163
+          date: "2026-12-11T00:00:00Z"
+        - count: 163
+          date: "2026-12-12T00:00:00Z"
+        - count: 163
+          date: "2026-12-13T00:00:00Z"
+        - count: 163
+          date: "2026-12-14T00:00:00Z"
+        - count: 163
+          date: "2026-12-15T00:00:00Z"
+        - count: 163
+          date: "2026-12-16T00:00:00Z"
+        - count: 163
+          date: "2026-12-17T00:00:00Z"
+        - count: 163
+          date: "2026-12-18T00:00:00Z"
+        - count: 163
+          date: "2026-12-19T00:00:00Z"
+        - count: 163
+          date: "2026-12-20T00:00:00Z"
+        - count: 163
+          date: "2026-12-21T00:00:00Z"
+        - count: 163
+          date: "2026-12-22T00:00:00Z"
+        - count: 163
+          date: "2026-12-23T00:00:00Z"
+        - count: 163
+          date: "2026-12-24T00:00:00Z"
+        - count: 163
+          date: "2026-12-25T00:00:00Z"
+      type: classic
+    list: []
+    mode: user
+    worldmap:
+      points:
+        - count: 4
+          lat: 39.5
+          lng: -99.06
+          location: United States of America
+        - count: 3
+          lat: 46.61
+          lng: 2.34
+          location: France
+        - count: 3
+          lat: 51.51
+          lng: -0.13
+          location: London, UK
+        - count: 2
+          lat: -33.87
+          lng: 151.21
+          location: Sydney, Australia
+        - count: 2
+          lat: -0.25
+          lng: 114.02
+          location: Indonesia
+        - count: 2
+          lat: 1.29
+          lng: 103.85
+          location: Singapore
+        - count: 2
+          lat: 12.97
+          lng: 77.59
+          location: Bangalore, India
+        - count: 2
+          lat: 38.9
+          lng: -77.04
+          location: Washington, D.C.
+        - count: 2
+          lat: 39.91
+          lng: 116.4
+          location: Beijing, China
+        - count: 2
+          lat: 51.13
+          lng: 10.29
+          location: Germany
+        - count: 2
+          lat: 52.52
+          lng: 13.41
+          location: Berlin
+        - count: 2
+          lat: 62.81
+          lng: 16.6
+          location: Sweden
+        - count: 1
+          lat: -36.85
+          lng: 174.76
+          location: Auckland, New Zealand
+        - count: 1
+          lat: -31.95
+          lng: 115.86
+          location: Perth, Australia
+        - count: 1
+          lat: -25.56
+          lng: 134.38
+          location: Australia
+        - count: 1
+          lat: -23.55
+          lng: -46.64
+          location: Sao Paulo, Brazil
+        - count: 1
+          lat: -16.4
+          lng: -71.54
+          location: Arequipa, Perú
+        - count: 1
+          lat: -10.81
+          lng: -53.05
+          location: Brazil
+        - count: 1
+          lat: -10.17
+          lng: -48.33
+          location: Palmas, Tocantins, Brazil
+        - count: 1
+          lat: -8.05
+          lng: -34.88
+          location: Recife, PE, Brazil
+        - count: 1
+          lat: -7.12
+          lng: -34.86
+          location: João Pessoa, Paraíba - Brazil
+        - count: 1
+          lat: 4.54
+          lng: -75.67
+          location: Armenia, Dilijan
+        - count: 1
+          lat: 12.57
+          lng: 99.96
+          location: Hua Hin, Thailand
+        - count: 1
+          lat: 14.6
+          lng: 120.98
+          location: Manila, Philippines
+        - count: 1
+          lat: 15.06
+          lng: 120.72
+          location: Mexico
+        - count: 1
+          lat: 21.02
+          lng: 105.84
+          location: Hanoi, Vietnam
+        - count: 1
+          lat: 28.62
+          lng: 77.21
+          location: New Delhi, India
+        - count: 1
+          lat: 29.76
+          lng: -95.36
+          location: Houston, Texas
+        - count: 1
+          lat: 30.29
+          lng: 120.16
+          location: Hangzhou
+        - count: 1
+          lat: 31.48
+          lng: 35
+          location: Israel
+        - count: 1
+          lat: 32.08
+          lng: 34.78
+          location: Tel Aviv, Israel
+        - count: 1
+          lat: 32.52
+          lng: 54.29
+          location: Iran
+        - count: 1
+          lat: 32.72
+          lng: -117.16
+          location: San Diego, CA
+        - count: 1
+          lat: 34.05
+          lng: -118.24
+          location: Los Angeles, CA
+        - count: 1
+          lat: 35.69
+          lng: 139.69
+          location: Tokyo, Japan
+        - count: 1
+          lat: 36.02
+          lng: 136.88
+          location: Japan
+        - count: 1
+          lat: 36.17
+          lng: -86.78
+          location: Nashville, TN
+        - count: 1
+          lat: 36.61
+          lng: 103.87
+          location: Shanghai Province , China
+        - count: 1
+          lat: 37.77
+          lng: -122.42
+          location: San Francisco
+        - count: 1
+          lat: 38.97
+          lng: -95.24
+          location: Lawrence, KS
+        - count: 1
+          lat: 39.34
+          lng: 22.56
+          location: Greece
+        - count: 1
+          lat: 40.27
+          lng: -74.8
+          location: Ewing, NJ
+        - count: 1
+          lat: 40.42
+          lng: -3.7
+          location: Madrid, Spain
+        - count: 1
+          lat: 40.71
+          lng: -74.01
+          location: New York, NY
+        - count: 1
+          lat: 41.01
+          lng: 28.95
+          location: Istanbul
+        - count: 1
+          lat: 41.69
+          lng: 44.83
+          location: Tbilisi
+        - count: 1
+          lat: 43.39
+          lng: -79.84
+          location: Burlington, VT
+        - count: 1
+          lat: 43.65
+          lng: -79.38
+          location: Toronto, Canada
+        - count: 1
+          lat: 45.46
+          lng: 9.19
+          location: Milan
+        - count: 1
+          lat: 45.51
+          lng: -73.59
+          location: Montreal, Canada
+        - count: 1
+          lat: 45.81
+          lng: 15.98
+          location: Zagreb, Croatia
+        - count: 1
+          lat: 46.79
+          lng: 8.12
+          location: Zurich, Switzerland
+        - count: 1
+          lat: 47.5
+          lng: 19.04
+          location: Budapest, Hungary
+        - count: 1
+          lat: 47.51
+          lng: 8.72
+          location: Winterthur, Switzerland
+        - count: 1
+          lat: 47.61
+          lng: -122.33
+          location: Seattle, WA
+        - count: 1
+          lat: 47.65
+          lng: 9.18
+          location: Kreuzlingen, Switzerland
+        - count: 1
+          lat: 49.15
+          lng: 31.23
+          location: Ukraine, Cherkasy
+        - count: 1
+          lat: 49.25
+          lng: -123.12
+          location: Vancouver, BC
+        - count: 1
+          lat: 49.78
+          lng: 15.33
+          location: Czech republic
+        - count: 1
+          lat: 50.06
+          lng: 19.94
+          location: Kraków, Poland
+        - count: 1
+          lat: 52.22
+          lng: 6.9
+          location: Enschede, The Netherlands
+        - count: 1
+          lat: 52.3
+          lng: 5.51
+          location: Netherlands
+        - count: 1
+          lat: 52.37
+          lng: 4.89
+          location: Amsterdam, Netherlands
+        - count: 1
+          lat: 53.48
+          lng: -2.24
+          location: Manchester, UK
+        - count: 1
+          lat: 53.55
+          lng: 9.99
+          location: Hamburg
+        - count: 1
+          lat: 54.69
+          lng: 25.28
+          location: Vilnius, Lithuania
+        - count: 1
+          lat: 55.75
+          lng: 37.62
+          location: Moscow, Russia
+        - count: 1
+          lat: 59.33
+          lng: 18.07
+          location: Stockholm
+        - count: 1
+          lat: 60.17
+          lng: 24.94
+          location: Helsinki, Finland
+user:
+  avatarUrl: https://avatars.githubusercontent.com/u/15092?u=7f743c3c4752785fe699656ae971ef897ff78c11&v=4
+  calendar:
+    contributionCalendar:
+      weeks:
+        - contributionDays:
+            - color: '#216e39'
+            - color: '#30a14e'
+        - contributionDays:
+            - color: '#216e39'
+            - color: '#216e39'
+            - color: '#216e39'
+            - color: '#30a14e'
+            - color: '#40c463'
+            - color: '#40c463'
+            - color: '#9be9a8'
+        - contributionDays:
+            - color: '#216e39'
+            - color: '#9be9a8'
+            - color: '#9be9a8'
+            - color: '#9be9a8'
+            - color: '#9be9a8'
+            - color: '#40c463'
+  contributionsCollection:
+    restrictedContributionsCount: 7082
+    totalCommitContributions: 10271
+    totalIssueContributions: 6300
+    totalPullRequestContributions: 3588
+    totalPullRequestReviewContributions: 2461
+  createdAt: "2008-06-26T05:47:55Z"
+  databaseId: 15092
+  followers:
+    totalCount: 602
+  following:
+    totalCount: 336
+  issueComments:
+    totalCount: 18406
+  location: Perth, Australia
+  login: jayvdb
+  name: John Vandenberg
+  organizations:
+    totalCount: 25
+  packages:
+    totalCount: 2
+  repositories:
+    totalCount: 89
+    totalDiskUsage: 661598
+  repositoriesContributedTo:
+    totalCount: 51
+  sponsorshipsAsMaintainer:
+    totalCount: 0
+  sponsorshipsAsSponsor:
+    totalCount: 0
+  starredRepositories:
+    totalCount: 2335
+  twitterUsername: jayvdb
+  watching:
+    totalCount: 2
+  websiteUrl: https://git-wrapped.com/profiles/jayvdb

@@ -34,70 +34,181 @@ Other analytics that show that the following is accurate:
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <!--
-Since switching from lowlighter/metrics to the Go port (jayvdb/github-metrics),
+README.md is generated: edit TEMPLATE.md instead.
+Since switching from lowlighter/metrics to the Go port (mjun0812/github-metrics),
 these files are no longer re-generated and are frozen at their last update:
   - lines.svg          (plugin `lines` not supported)
   - followup.svg       (plugin `followup` not supported)
   - snippet.svg        (plugin `code` not supported)
   - stackoverflow.svg  (plugin `stackoverflow` not supported; also feeds the
                         reputation badges above)
-  - README.md          (`markdown` template not supported; TEMPLATE.md is no
-                        longer rendered, so edit README.md directly)
 -->
 
 ### 📈 Stats
 
-<a href="https://rawcdn.githack.com/jayvdb/jayvdb/main/github-metrics.html">
-<img src="./stats.svg">
+<a href="https://raw.githack.com/jayvdb/jayvdb/main/github-metrics.html">
+<img src="stats.svg" alt="stats" width="480">
 </a>
 
-<!--
-<a href="https://rawcdn.githack.com/jayvdb/jayvdb/main/github-metrics.html">
-<img src="./lines.svg">
-</a>
--->
+### 📚 Languages
 
-### 📚 Most used languages
-
-<a href="https://rawcdn.githack.com/jayvdb/jayvdb/main/github-metrics.html">
-<img src="./languages.svg">
+<a href="https://raw.githack.com/jayvdb/jayvdb/main/github-metrics.html">
+<!-- github-metrics:languages:start -->
+<img src="languages.svg" alt="languages" width="480">
+<!-- github-metrics:languages:end -->
 </a>
 
-### 📚 Recent languages
-
-<a href="https://rawcdn.githack.com/jayvdb/jayvdb/main/github-metrics.html">
-<img src="./recent-languages.svg">
-</a>
-
+<!-- github-metrics:notable:start -->
 ### Notable contributions
 
-<a href="https://rawcdn.githack.com/jayvdb/jayvdb/main/github-metrics.html">
-<img src="./notable.svg">
+<table>
+<tr>
+<td><a href="https://github.com/uutils"><img src="https://avatars.githubusercontent.com/u/5148717?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/uutils"><b>@uutils</b></a><br>
+<a href="https://github.com/uutils/coreutils/commits?author=jayvdb">coreutils</a> <sub>★ 24.5k · <a href="https://github.com/uutils/coreutils/commits?author=jayvdb">commits</a> · <a href="https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/uutils/coreutils/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/blackducksoftware"><img src="https://avatars.githubusercontent.com/u/431461?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/blackducksoftware"><b>@blackducksoftware</b></a><br>
+<a href="https://github.com/blackducksoftware/ohloh-ui/commits?author=jayvdb">ohloh-ui</a> <sub>★ 130 · <a href="https://github.com/blackducksoftware/ohloh-ui/commits?author=jayvdb">commits</a> · <a href="https://github.com/blackducksoftware/ohloh-ui/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/blackducksoftware/ohloh-ui/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Byron"><img src="https://avatars.githubusercontent.com/u/63622?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/Byron"><b>@Byron</b></a><br>
+<a href="https://github.com/Byron/open-rs/commits?author=jayvdb">open-rs</a> <sub>★ 406 · <a href="https://github.com/Byron/open-rs/commits?author=jayvdb">commits</a> · <a href="https://github.com/Byron/open-rs/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/Byron/open-rs/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Z3Prover"><img src="https://avatars.githubusercontent.com/u/11668813?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/Z3Prover"><b>@Z3Prover</b></a><br>
+<a href="https://github.com/Z3Prover/z3/commits?author=jayvdb">z3</a> <sub>★ 13.2k · <a href="https://github.com/Z3Prover/z3/commits?author=jayvdb">commits</a> · <a href="https://github.com/Z3Prover/z3/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/Z3Prover/z3/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/rustsec"><img src="https://avatars.githubusercontent.com/u/25397242?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/rustsec"><b>@rustsec</b></a><br>
+<a href="https://github.com/rustsec/advisory-db/commits?author=jayvdb">advisory-db</a> <sub>★ 1.2k · <a href="https://github.com/rustsec/advisory-db/commits?author=jayvdb">commits</a> · <a href="https://github.com/rustsec/advisory-db/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/rustsec/advisory-db/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/denoland"><img src="https://avatars.githubusercontent.com/u/42048915?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/denoland"><b>@denoland</b></a><br>
+<a href="https://github.com/denoland/deno/commits?author=jayvdb">deno</a> <sub>★ 109.1k · <a href="https://github.com/denoland/deno/commits?author=jayvdb">commits</a> · <a href="https://github.com/denoland/deno/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/denoland/deno/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/gfx-rs"><img src="https://avatars.githubusercontent.com/u/8213174?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/gfx-rs"><b>@gfx-rs</b></a><br>
+<a href="https://github.com/gfx-rs/wgpu/commits?author=jayvdb">wgpu</a> <sub>★ 18.9k · <a href="https://github.com/gfx-rs/wgpu/commits?author=jayvdb">commits</a> · <a href="https://github.com/gfx-rs/wgpu/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/gfx-rs/wgpu/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/kube-rs"><img src="https://avatars.githubusercontent.com/u/87537212?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/kube-rs"><b>@kube-rs</b></a><br>
+<a href="https://github.com/kube-rs/kube/commits?author=jayvdb">kube</a> <sub>★ 3.9k · <a href="https://github.com/kube-rs/kube/commits?author=jayvdb">commits</a> · <a href="https://github.com/kube-rs/kube/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/kube-rs/kube/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/tokio-rs"><img src="https://avatars.githubusercontent.com/u/20248544?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/tokio-rs"><b>@tokio-rs</b></a><br>
+<a href="https://github.com/tokio-rs/mini-redis/commits?author=jayvdb">mini-redis</a> <sub>★ 4.8k · <a href="https://github.com/tokio-rs/mini-redis/commits?author=jayvdb">commits</a> · <a href="https://github.com/tokio-rs/mini-redis/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/tokio-rs/mini-redis/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Electron100"><img src="https://avatars.githubusercontent.com/u/174726?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/Electron100"><b>@Electron100</b></a><br>
+<a href="https://github.com/Electron100/butane/commits?author=jayvdb">butane</a> <sub>★ 160 · <a href="https://github.com/Electron100/butane/commits?author=jayvdb">commits</a> · <a href="https://github.com/Electron100/butane/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/Electron100/butane/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/py2many"><img src="https://avatars.githubusercontent.com/u/103382112?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/py2many"><b>@py2many</b></a><br>
+<a href="https://github.com/py2many/py2many/commits?author=jayvdb">py2many</a> <sub>★ 1.4k · <a href="https://github.com/py2many/py2many/commits?author=jayvdb">commits</a> · <a href="https://github.com/py2many/py2many/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/py2many/py2many/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/awslabs"><img src="https://avatars.githubusercontent.com/u/3299148?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/awslabs"><b>@awslabs</b></a><br>
+<a href="https://github.com/awslabs/aws-sdk-rust/commits?author=jayvdb">aws-sdk-rust</a> <sub>★ 3.4k · <a href="https://github.com/awslabs/aws-sdk-rust/commits?author=jayvdb">commits</a> · <a href="https://github.com/awslabs/aws-sdk-rust/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/awslabs/aws-sdk-rust/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/oxidecomputer"><img src="https://avatars.githubusercontent.com/u/54040662?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/oxidecomputer"><b>@oxidecomputer</b></a><br>
+<a href="https://github.com/oxidecomputer/typify/commits?author=jayvdb">typify</a> <sub>★ 936 · <a href="https://github.com/oxidecomputer/typify/commits?author=jayvdb">commits</a> · <a href="https://github.com/oxidecomputer/typify/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/oxidecomputer/typify/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/juhaku"><img src="https://avatars.githubusercontent.com/u/26358664?s=64&amp;u=7731e77f8a25e9bb6e4804345b7e288a58315b65&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/juhaku"><b>@juhaku</b></a><br>
+<a href="https://github.com/juhaku/utoipa/commits?author=jayvdb">utoipa</a> <sub>★ 4.2k · <a href="https://github.com/juhaku/utoipa/commits?author=jayvdb">commits</a> · <a href="https://github.com/juhaku/utoipa/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/juhaku/utoipa/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/foxglove"><img src="https://avatars.githubusercontent.com/u/78454435?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/foxglove"><b>@foxglove</b></a><br>
+<a href="https://github.com/foxglove/mcap/commits?author=jayvdb">mcap</a> <sub>★ 1.2k · <a href="https://github.com/foxglove/mcap/commits?author=jayvdb">commits</a> · <a href="https://github.com/foxglove/mcap/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/foxglove/mcap/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/ast-grep"><img src="https://avatars.githubusercontent.com/u/114017360?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/ast-grep"><b>@ast-grep</b></a><br>
+<a href="https://github.com/ast-grep/ast-grep/commits?author=jayvdb">ast-grep</a> <sub>★ 17.2k · <a href="https://github.com/ast-grep/ast-grep/commits?author=jayvdb">commits</a> · <a href="https://github.com/ast-grep/ast-grep/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/ast-grep/ast-grep/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/ast-grep"><img src="https://avatars.githubusercontent.com/u/114017360?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/ast-grep"><b>@ast-grep</b></a><br>
+<a href="https://github.com/ast-grep/ast-grep.github.io/commits?author=jayvdb">ast-grep.github.io</a> <sub>★ 66 · <a href="https://github.com/ast-grep/ast-grep.github.io/commits?author=jayvdb">commits</a> · <a href="https://github.com/ast-grep/ast-grep.github.io/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/ast-grep/ast-grep.github.io/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/topgrade-rs"><img src="https://avatars.githubusercontent.com/u/115571740?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/topgrade-rs"><b>@topgrade-rs</b></a><br>
+<a href="https://github.com/topgrade-rs/topgrade/commits?author=jayvdb">topgrade</a> <sub>★ 5k · <a href="https://github.com/topgrade-rs/topgrade/commits?author=jayvdb">commits</a> · <a href="https://github.com/topgrade-rs/topgrade/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/topgrade-rs/topgrade/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/rscarson"><img src="https://avatars.githubusercontent.com/u/1036584?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/rscarson"><b>@rscarson</b></a><br>
+<a href="https://github.com/rscarson/rustyscript/commits?author=jayvdb">rustyscript</a> <sub>★ 390 · <a href="https://github.com/rscarson/rustyscript/commits?author=jayvdb">commits</a> · <a href="https://github.com/rscarson/rustyscript/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/rscarson/rustyscript/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/apache"><img src="https://avatars.githubusercontent.com/u/47359?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/apache"><b>@apache</b></a><br>
+<a href="https://github.com/apache/arrow-rs-object-store/commits?author=jayvdb">arrow-rs-object-store</a> <sub>★ 345 · <a href="https://github.com/apache/arrow-rs-object-store/commits?author=jayvdb">commits</a> · <a href="https://github.com/apache/arrow-rs-object-store/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/apache/arrow-rs-object-store/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/huggingface"><img src="https://avatars.githubusercontent.com/u/25720743?s=64&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/huggingface"><b>@huggingface</b></a><br>
+<a href="https://github.com/huggingface/ml-intern/commits?author=jayvdb">ml-intern</a> <sub>★ 10.7k · <a href="https://github.com/huggingface/ml-intern/commits?author=jayvdb">commits</a> · <a href="https://github.com/huggingface/ml-intern/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/huggingface/ml-intern/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+<tr>
+<td><a href="https://github.com/romancitodev"><img src="https://avatars.githubusercontent.com/u/84428770?s=64&amp;u=afc495d9d9c672ca82816d60f8d3b864ae699de5&amp;v=4" alt="" width="32" height="32"></a></td>
+<td><a href="https://github.com/romancitodev"><b>@romancitodev</b></a><br>
+<a href="https://github.com/romancitodev/cargo-pretty/commits?author=jayvdb">cargo-pretty</a> <sub>★ 314 · <a href="https://github.com/romancitodev/cargo-pretty/commits?author=jayvdb">commits</a> · <a href="https://github.com/romancitodev/cargo-pretty/pulls?q=is%3Apr+author%3Ajayvdb">pull requests</a> · <a href="https://github.com/romancitodev/cargo-pretty/issues?q=is%3Aissue+author%3Ajayvdb">issues</a></sub></td>
+</tr>
+</table>
+<!-- github-metrics:notable:end -->
+
+### ⭐ Stargazers
+
+<a href="https://raw.githack.com/jayvdb/jayvdb/main/github-metrics.html">
+<!-- github-metrics:stargazers:start -->
+<img src="stargazers.svg" alt="stargazers" width="480">
+<!-- github-metrics:stargazers:end -->
 </a>
 
 ### 🏅 Achievements
 
-<a href="https://rawcdn.githack.com/jayvdb/jayvdb/main/github-metrics.html">
-<img src="./achievements.svg">
+<a href="https://raw.githack.com/jayvdb/jayvdb/main/github-metrics.html">
+<!-- github-metrics:achievements:start -->
+<img src="achievements.svg" alt="achievements" width="480">
+<!-- github-metrics:achievements:end -->
 </a>
 
-<!--
-### Followup
-
-![](./followup.svg)
--->
-
-![](./reactions.svg)
+<!-- github-metrics:reactions:start -->
+<img src="reactions.svg" alt="reactions" width="480">
+<!-- github-metrics:reactions:end -->
 
 ### Habits
 
-<a href="https://rawcdn.githack.com/jayvdb/jayvdb/main/github-metrics.html">
-<img src="./habits.svg">
+<a href="https://raw.githack.com/jayvdb/jayvdb/main/github-metrics.html">
+<!-- github-metrics:habits:start -->
+<img src="habits.svg" alt="habits" width="480">
+<!-- github-metrics:habits:end -->
 
-<img src="./isocalendar.svg">
-</a>
+<!-- github-metrics:isocalendar:start -->
+<img src="isocalendar.svg" alt="isocalendar" width="480">
+<!-- github-metrics:isocalendar:end -->
 
-<img src="./calendar.svg">
+<!-- github-metrics:calendar:start -->
+<img src="calendar.svg" alt="calendar" width="480">
+<!-- github-metrics:calendar:end -->
 </a>
 
 <!--
@@ -115,5 +226,5 @@ these files are no longer re-generated and are frozen at their last update:
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <h6 align="right"><em>
-    Generated daily with <a href="https://github.com/jayvdb/github-metrics">jayvdb/github-metrics</a> 🛠️
+    Generated with <a href="https://github.com/mjun0812/github-metrics">mjun0812/github-metrics</a> 🛠️
 </em></h6>

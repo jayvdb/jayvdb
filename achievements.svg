@@ -44,14 +44,45 @@
           </text>
           <rect x="211" y="36" width="35" height="16" rx="8" ry="8" fill="#EB355E" fill-opacity="0.15" stroke="#EB355E"/>
           <text x="228" y="47" font-size="10" fill="#EB355E" text-anchor="middle">
-            3527
+            3588
           </text>
           <text x="52" y="62" font-size="12" fill="#666666">
-            Opened 3527 pull requests
+            Opened 3588 pull requests
+          </text>
+        </g>
+        <g class="achievement s" data-rank="S" data-icon="repo-forked">
+          <g transform="translate(4,84)">
+            <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
+              <g stroke-width="2" fill="none" fill-rule="evenodd">
+                <path d="M37.303 21.591a5.84 5.84 0 00-1.877-1.177 6.138 6.138 0 00-4.432 0 5.822 5.822 0 00-1.879 1.177L28 22.638l-1.115-1.047c-1.086-1.018-2.559-1.59-4.094-1.59-1.536 0-3.008.572-4.094 1.59-1.086 1.02-1.696 2.4-1.696 3.84 0 1.441.61 2.823 1.696 3.841l1.115 1.046L28 38l8.189-7.682 1.115-1.046a5.422 5.422 0 001.256-1.761 5.126 5.126 0 000-4.157 5.426 5.426 0 00-1.256-1.763z" stroke="#EB355E" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M15.967 42.705A18.922 18.922 0 0028 47a18.92 18.92 0 0011.076-3.56m-.032-30.902A18.914 18.914 0 0028 9c-4.09 0-7.876 1.292-10.976 3.49" stroke="#731237" stroke-linecap="round"/>
+                <g transform="translate(7 10)" stroke="#EB355E">
+                  <path d="M6 0v7c0 2.21-1.343 3-3 3s-3-.79-3-3V0" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path stroke-linecap="round" d="M3 0v19.675"/>
+                  <rect stroke-linejoin="round" x="1" y="20" width="4" height="16" rx="2"/>
+                </g>
+                <g transform="translate(43 10)" stroke="#EB355E">
+                  <path stroke-linecap="round" d="M2 15.968v3.674"/>
+                  <path d="M4 15.642H0L.014 4.045A4.05 4.05 0 014.028 0L4 15.642z" stroke-linecap="round" stroke-linejoin="round"/>
+                  <rect stroke-linejoin="round" y="19.968" width="4" height="16" rx="2"/>
+                </g>
+                <path d="M41.364 8.062A23.888 23.888 0 0028 4a23.89 23.89 0 00-11.95 3.182M4.75 22.021A24.045 24.045 0 004 28c0 1.723.182 3.404.527 5.024m10.195 14.971A23.888 23.888 0 0028 52c4.893 0 9.444-1.464 13.239-3.979m9-10.98A23.932 23.932 0 0052 28c0-2.792-.477-5.472-1.353-7.964" stroke="#731237" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </g>
+          <text x="52" y="100" font-size="14" fill="#EB355E">
+            Master forker
+          </text>
+          <rect x="180" y="88" width="35" height="16" rx="8" ry="8" fill="#EB355E" fill-opacity="0.15" stroke="#EB355E"/>
+          <text x="198" y="99" font-size="10" fill="#EB355E" text-anchor="middle">
+            1610
+          </text>
+          <text x="52" y="114" font-size="12" fill="#666666">
+            Forked 1610 public repositories
           </text>
         </g>
         <g class="achievement s" data-rank="S" data-icon="calendar">
-          <g transform="translate(4,84)">
+          <g transform="translate(4,136)">
             <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
               <g transform="translate(5 4)" fill="none" fill-rule="evenodd">
                 <path d="M46 44.557v1a2 2 0 01-2 2H2a2 2 0 01-2-2v-1" stroke="#731237" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -67,19 +98,19 @@
               </g>
             </svg>
           </g>
-          <text x="52" y="100" font-size="14" fill="#EB355E">
+          <text x="52" y="152" font-size="14" fill="#EB355E">
             Master member
           </text>
-          <rect x="196" y="88" width="23" height="16" rx="8" ry="8" fill="#EB355E" fill-opacity="0.15" stroke="#EB355E"/>
-          <text x="207" y="99" font-size="10" fill="#EB355E" text-anchor="middle">
+          <rect x="196" y="140" width="23" height="16" rx="8" ry="8" fill="#EB355E" fill-opacity="0.15" stroke="#EB355E"/>
+          <text x="207" y="151" font-size="10" fill="#EB355E" text-anchor="middle">
             18
           </text>
-          <text x="52" y="114" font-size="12" fill="#666666">
+          <text x="52" y="166" font-size="12" fill="#666666">
             Registered 18 years ago
           </text>
         </g>
         <g class="achievement s" data-rank="S" data-icon="code-square">
-          <g transform="translate(4,136)">
+          <g transform="translate(4,188)">
             <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
               <g stroke-linecap="round" stroke-width="2" fill="none" fill-rule="evenodd">
                 <path d="M17.135 7.988l-3.303.669a2 2 0 00-1.586 2.223l4.708 35.392a1.498 1.498 0 01-1.162 1.66 1.523 1.523 0 01-1.775-1.01L4.951 19.497a2 2 0 011.215-2.507l2.946-1.072" stroke="#731237" stroke-linejoin="round"/>
@@ -91,19 +122,19 @@
               </g>
             </svg>
           </g>
-          <text x="52" y="152" font-size="14" fill="#EB355E">
+          <text x="52" y="204" font-size="14" fill="#EB355E">
             Master polyglot
           </text>
-          <rect x="193" y="140" width="23" height="16" rx="8" ry="8" fill="#EB355E" fill-opacity="0.15" stroke="#EB355E"/>
-          <text x="204" y="151" font-size="10" fill="#EB355E" text-anchor="middle">
+          <rect x="193" y="192" width="23" height="16" rx="8" ry="8" fill="#EB355E" fill-opacity="0.15" stroke="#EB355E"/>
+          <text x="204" y="203" font-size="10" fill="#EB355E" text-anchor="middle">
             24
           </text>
-          <text x="52" y="166" font-size="12" fill="#666666">
+          <text x="52" y="218" font-size="12" fill="#666666">
             Has used 24 programming languages across owned repositories
           </text>
         </g>
         <g class="achievement s" data-rank="S" data-icon="eye">
-          <g transform="translate(4,188)">
+          <g transform="translate(4,240)">
             <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
               <g stroke-linecap="round" stroke-width="2" fill="none" fill-rule="evenodd">
                 <g stroke="#731237">
@@ -124,19 +155,19 @@
               </g>
             </svg>
           </g>
-          <text x="52" y="204" font-size="14" fill="#EB355E">
+          <text x="52" y="256" font-size="14" fill="#EB355E">
             Master reviewer
           </text>
-          <rect x="198" y="192" width="35" height="16" rx="8" ry="8" fill="#EB355E" fill-opacity="0.15" stroke="#EB355E"/>
-          <text x="215" y="203" font-size="10" fill="#EB355E" text-anchor="middle">
-            2468
+          <rect x="198" y="244" width="35" height="16" rx="8" ry="8" fill="#EB355E" fill-opacity="0.15" stroke="#EB355E"/>
+          <text x="215" y="255" font-size="10" fill="#EB355E" text-anchor="middle">
+            2461
           </text>
-          <text x="52" y="218" font-size="12" fill="#666666">
-            Reviewed 2468 pull requests
+          <text x="52" y="270" font-size="12" fill="#666666">
+            Reviewed 2461 pull requests
           </text>
         </g>
         <g class="achievement s" data-rank="S" data-icon="star">
-          <g transform="translate(4,240)">
+          <g transform="translate(4,292)">
             <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
               <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none" fill-rule="evenodd">
                 <path stroke="#EB355E" d="M28.017 5v3M36.006 7.013l-1.987 2.024M20.021 7.011l1.988 2.011M28.806 30.23c-2.206-3.88-5.25-2.234-5.25-2.234 1.007 2.24 1.688 3.72 2.742 8.724.957 4.551 3.785 7.409 7.687 7.293l5.028 6.003M29.03 34.057L29 20.007m4.012 9.004V17.005m4.006 11.99l-.003-9.353"/>
@@ -148,19 +179,19 @@
               </g>
             </svg>
           </g>
-          <text x="52" y="256" font-size="14" fill="#EB355E">
+          <text x="52" y="308" font-size="14" fill="#EB355E">
             Master stargazer
           </text>
-          <rect x="203" y="244" width="35" height="16" rx="8" ry="8" fill="#EB355E" fill-opacity="0.15" stroke="#EB355E"/>
-          <text x="221" y="255" font-size="10" fill="#EB355E" text-anchor="middle">
-            2333
+          <rect x="203" y="296" width="35" height="16" rx="8" ry="8" fill="#EB355E" fill-opacity="0.15" stroke="#EB355E"/>
+          <text x="221" y="307" font-size="10" fill="#EB355E" text-anchor="middle">
+            2335
           </text>
-          <text x="52" y="270" font-size="12" fill="#666666">
-            Starred 2333 repositories
+          <text x="52" y="322" font-size="12" fill="#666666">
+            Starred 2335 repositories
           </text>
         </g>
         <g class="achievement s" data-rank="S" data-icon="organization">
-          <g transform="translate(4,292)">
+          <g transform="translate(4,344)">
             <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
               <g stroke-linecap="round" stroke-width="2" fill="none" fill-rule="evenodd">
                 <g stroke="#731237" stroke-linejoin="round">
@@ -173,19 +204,19 @@
               </g>
             </svg>
           </g>
-          <text x="52" y="308" font-size="14" fill="#EB355E">
+          <text x="52" y="360" font-size="14" fill="#EB355E">
             Master worker
           </text>
-          <rect x="187" y="296" width="23" height="16" rx="8" ry="8" fill="#EB355E" fill-opacity="0.15" stroke="#EB355E"/>
-          <text x="198" y="307" font-size="10" fill="#EB355E" text-anchor="middle">
+          <rect x="187" y="348" width="23" height="16" rx="8" ry="8" fill="#EB355E" fill-opacity="0.15" stroke="#EB355E"/>
+          <text x="198" y="359" font-size="10" fill="#EB355E" text-anchor="middle">
             25
           </text>
-          <text x="52" y="322" font-size="12" fill="#666666">
+          <text x="52" y="374" font-size="12" fill="#666666">
             Member of 25 organizations
           </text>
         </g>
         <g class="achievement a" data-rank="A" data-icon="repo">
-          <g transform="translate(4,344)">
+          <g transform="translate(4,396)">
             <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
               <g stroke-linecap="round" stroke-width="2" fill="none" fill-rule="evenodd">
                 <g stroke="#B59151">
@@ -204,19 +235,19 @@
               </g>
             </svg>
           </g>
-          <text x="52" y="360" font-size="14" fill="#D79533">
+          <text x="52" y="412" font-size="14" fill="#D79533">
             Super developer
           </text>
-          <rect x="201" y="348" width="23" height="16" rx="8" ry="8" fill="#E7BD69" fill-opacity="0.15" stroke="#D79533"/>
-          <text x="212" y="359" font-size="10" fill="#D79533" text-anchor="middle">
+          <rect x="201" y="400" width="23" height="16" rx="8" ry="8" fill="#E7BD69" fill-opacity="0.15" stroke="#D79533"/>
+          <text x="212" y="411" font-size="10" fill="#D79533" text-anchor="middle">
             89
           </text>
-          <text x="52" y="374" font-size="12" fill="#666666">
+          <text x="52" y="426" font-size="12" fill="#666666">
             Published 89 public repositories
           </text>
         </g>
         <g class="achievement a" data-rank="A" data-icon="people">
-          <g transform="translate(4,396)">
+          <g transform="translate(4,448)">
             <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
               <g transform="translate(4 4)" stroke-width="2" fill="none" fill-rule="evenodd">
                 <path d="M33.432 1.924A23.922 23.922 0 0024 0c-3.945 0-7.668.952-10.95 2.638m-9.86 9.398A23.89 23.89 0 000 24a23.9 23.9 0 002.274 10.21m3.45 5.347a23.992 23.992 0 0012.929 7.845m13.048-.664c4.43-1.5 8.28-4.258 11.123-7.848m3.16-5.245A23.918 23.918 0 0048 24c0-1.87-.214-3.691-.619-5.439M40.416 6.493a24.139 24.139 0 00-1.574-1.355" stroke="#FFD576" stroke-linecap="round"/>
@@ -247,19 +278,19 @@
               </g>
             </svg>
           </g>
-          <text x="52" y="412" font-size="14" fill="#D79533">
+          <text x="52" y="464" font-size="14" fill="#D79533">
             Super influencer
           </text>
-          <rect x="200" y="400" width="29" height="16" rx="8" ry="8" fill="#E7BD69" fill-opacity="0.15" stroke="#D79533"/>
-          <text x="214" y="411" font-size="10" fill="#D79533" text-anchor="middle">
-            600
+          <rect x="200" y="452" width="29" height="16" rx="8" ry="8" fill="#E7BD69" fill-opacity="0.15" stroke="#D79533"/>
+          <text x="214" y="463" font-size="10" fill="#D79533" text-anchor="middle">
+            602
           </text>
-          <text x="52" y="426" font-size="12" fill="#666666">
-            Followed by 600 users
+          <text x="52" y="478" font-size="12" fill="#666666">
+            Followed by 602 users
           </text>
         </g>
         <g class="achievement b" data-rank="B" data-icon="person-add">
-          <g transform="translate(4,448)">
+          <g transform="translate(4,500)">
             <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
               <g fill="none" fill-rule="evenodd">
                 <path d="M35 31a7 7 0 1114 0 7 7 0 01-14 0zm12-13a3 3 0 116 0 3 3 0 01-6 0zM33 49a3 3 0 116 0 3 3 0 01-6 0zM4 15a3 3 0 116 0 3 3 0 01-6 0zm37-8.5a2.5 2.5 0 115 0 2.5 2.5 0 01-5 0zM10 14l4.029-.576M19.008 26.016L21 19M29.019 34.001l5.967-1.948M36.997 46.003l2.977-8.02M46.05 24.031L48 21M28.787 18.012l7.248 8.009" stroke="#B2A8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -270,19 +301,19 @@
               </g>
             </svg>
           </g>
-          <text x="52" y="464" font-size="14" fill="#9D8FFF">
+          <text x="52" y="516" font-size="14" fill="#9D8FFF">
             Great follower
           </text>
-          <rect x="185" y="452" width="29" height="16" rx="8" ry="8" fill="#9E91FF" fill-opacity="0.15" stroke="#9D8FFF"/>
-          <text x="200" y="463" font-size="10" fill="#9D8FFF" text-anchor="middle">
-            335
+          <rect x="185" y="504" width="29" height="16" rx="8" ry="8" fill="#9E91FF" fill-opacity="0.15" stroke="#9D8FFF"/>
+          <text x="200" y="515" font-size="10" fill="#9D8FFF" text-anchor="middle">
+            336
           </text>
-          <text x="52" y="478" font-size="12" fill="#666666">
-            Following 335 users
+          <text x="52" y="530" font-size="12" fill="#666666">
+            Following 336 users
           </text>
         </g>
         <g class="achievement b" data-rank="B" data-icon="code">
-          <g transform="translate(4,500)">
+          <g transform="translate(4,552)">
             <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
               <g stroke-width="2" fill="none" fill-rule="evenodd">
                 <path d="M20 48.875v-12.75c0-1.33.773-2.131 2.385-2.125h26.23c1.612-.006 2.385.795 2.385 2.125v12.75C51 50.198 50.227 51 48.615 51h-26.23C20.773 51 20 50.198 20 48.875zM37 40.505h9M37 44.492h6" stroke="#7D6CFF" stroke-linecap="round" stroke-linejoin="round"/>
@@ -297,19 +328,19 @@
               </g>
             </svg>
           </g>
-          <text x="52" y="516" font-size="14" fill="#9D8FFF">
+          <text x="52" y="568" font-size="14" fill="#9D8FFF">
             Great gister
           </text>
-          <rect x="171" y="504" width="23" height="16" rx="8" ry="8" fill="#9E91FF" fill-opacity="0.15" stroke="#9D8FFF"/>
-          <text x="182" y="515" font-size="10" fill="#9D8FFF" text-anchor="middle">
+          <rect x="171" y="556" width="23" height="16" rx="8" ry="8" fill="#9E91FF" fill-opacity="0.15" stroke="#9D8FFF"/>
+          <text x="182" y="567" font-size="10" fill="#9D8FFF" text-anchor="middle">
             31
           </text>
-          <text x="52" y="530" font-size="12" fill="#666666">
+          <text x="52" y="582" font-size="12" fill="#666666">
             Published 31 gists
           </text>
         </g>
         <g class="achievement c" data-rank="C" data-icon="comment-discussion">
-          <g transform="translate(4,552)">
+          <g transform="translate(4,604)">
             <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
               <g fill="none" fill-rule="evenodd">
                 <path d="M6 42c.45-3.415 3.34-6 7-6 1.874 0 3.752.956 5 3m-6-13a5 5 0 110 10 5 5 0 010-10zm38 16c-.452-3.415-3.34-6-7-6-1.874 0-3.752.956-5 3m6-13a5 5 0 100 10 5 5 0 000-10z" stroke="#79B8FF" stroke-width="2" stroke-linecap="round"/>
@@ -322,19 +353,19 @@
               </g>
             </svg>
           </g>
-          <text x="52" y="568" font-size="14" fill="#58A6FF">
+          <text x="52" y="620" font-size="14" fill="#58A6FF">
             Chatter
           </text>
-          <rect x="144" y="556" width="29" height="16" rx="8" ry="8" fill="#58A6FF" fill-opacity="0.15" stroke="#58A6FF"/>
-          <text x="158" y="567" font-size="10" fill="#58A6FF" text-anchor="middle">
-            152
+          <rect x="144" y="608" width="29" height="16" rx="8" ry="8" fill="#58A6FF" fill-opacity="0.15" stroke="#58A6FF"/>
+          <text x="158" y="619" font-size="10" fill="#58A6FF" text-anchor="middle">
+            154
           </text>
-          <text x="52" y="582" font-size="12" fill="#666666">
-            Started or commented on 152 discussions
+          <text x="52" y="634" font-size="12" fill="#666666">
+            Started or commented on 154 discussions
           </text>
         </g>
         <g class="achievement c" data-rank="C" data-icon="rocket">
-          <g transform="translate(4,604)">
+          <g transform="translate(4,656)">
             <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
               <g stroke-width="2" fill="none" fill-rule="evenodd">
                 <g stroke="#79B8FF">
@@ -349,19 +380,19 @@
               </g>
             </svg>
           </g>
-          <text x="52" y="620" font-size="14" fill="#58A6FF">
+          <text x="52" y="672" font-size="14" fill="#58A6FF">
             Deployer
           </text>
-          <rect x="154" y="608" width="23" height="16" rx="8" ry="8" fill="#58A6FF" fill-opacity="0.15" stroke="#58A6FF"/>
-          <text x="165" y="619" font-size="10" fill="#58A6FF" text-anchor="middle">
+          <rect x="154" y="660" width="23" height="16" rx="8" ry="8" fill="#58A6FF" fill-opacity="0.15" stroke="#58A6FF"/>
+          <text x="165" y="671" font-size="10" fill="#58A6FF" text-anchor="middle">
             52
           </text>
-          <text x="52" y="634" font-size="12" fill="#666666">
+          <text x="52" y="686" font-size="12" fill="#666666">
             Performed 52 deployments across owned repositories
           </text>
         </g>
         <g class="achievement c" data-rank="C" data-icon="comment">
-          <g transform="translate(4,656)">
+          <g transform="translate(4,708)">
             <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
               <g fill="none" fill-rule="evenodd">
                 <path d="M28 37c1.003.005.997-.443 1-1 .004-1.458-.004-4.629 0-6-.007-.564-.068-.987-1-1-2.118 0-4 1.79-4 4s1.882 4 4 4zM48 37c-1.003.005-.997-.443-1-1-.004-1.458.004-4.629 0-6 .007-.564.068-.987 1-1 2.118 0 4 1.79 4 4s-1.882 4-4 4z" stroke="#2088FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -376,19 +407,19 @@
               </g>
             </svg>
           </g>
-          <text x="52" y="672" font-size="14" fill="#58A6FF">
+          <text x="52" y="724" font-size="14" fill="#58A6FF">
             Helper
           </text>
-          <rect x="139" y="660" width="16" height="16" rx="8" ry="8" fill="#58A6FF" fill-opacity="0.15" stroke="#58A6FF"/>
-          <text x="147" y="671" font-size="10" fill="#58A6FF" text-anchor="middle">
+          <rect x="139" y="712" width="16" height="16" rx="8" ry="8" fill="#58A6FF" fill-opacity="0.15" stroke="#58A6FF"/>
+          <text x="147" y="723" font-size="10" fill="#58A6FF" text-anchor="middle">
             3
           </text>
-          <text x="52" y="686" font-size="12" fill="#666666">
+          <text x="52" y="738" font-size="12" fill="#666666">
             Marked as answer on 3 discussions
           </text>
         </g>
         <g class="achievement c" data-rank="C" data-icon="repo-forked">
-          <g transform="translate(4,708)">
+          <g transform="translate(4,760)">
             <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
               <g transform="translate(4 4)" fill="none" fill-rule="evenodd">
                 <path d="M20.065 47.122c.44-.525.58-1.448.58-1.889 0-2.204-1.483-3.967-3.633-4.187.447-1.537.58-2.64.397-3.31-.25-.92-.745-1.646-1.409-2.235m-5.97-7.157c.371-.254.911-.748 1.62-1.48a8.662 8.662 0 001.432-2.366M47 22h-7c-1.538 0-2.749-.357-4-1h-5c-1.789.001-3-1.3-3-2.955 0-1.656 1.211-3.04 3-3.045h2c.027-1.129.513-2.17 1-3m3.082 32.004C34.545 43.028 34.02 40.569 34 39v-1h-1c-2.603-.318-5-2.913-5-5.997S30.397 26 33 26h9c2.384 0 4.326 1.024 5.27 3" stroke="#79B8FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
@@ -413,19 +444,19 @@
               </g>
             </svg>
           </g>
-          <text x="52" y="724" font-size="14" fill="#58A6FF">
+          <text x="52" y="776" font-size="14" fill="#58A6FF">
             Inspirer
           </text>
-          <rect x="145" y="712" width="16" height="16" rx="8" ry="8" fill="#58A6FF" fill-opacity="0.15" stroke="#58A6FF"/>
-          <text x="153" y="723" font-size="10" fill="#58A6FF" text-anchor="middle">
+          <rect x="145" y="764" width="16" height="16" rx="8" ry="8" fill="#58A6FF" fill-opacity="0.15" stroke="#58A6FF"/>
+          <text x="153" y="775" font-size="10" fill="#58A6FF" text-anchor="middle">
             8
           </text>
-          <text x="52" y="738" font-size="12" fill="#666666">
+          <text x="52" y="790" font-size="12" fill="#666666">
             Most forked repository has 8 forks
           </text>
         </g>
         <g class="achievement c" data-rank="C" data-icon="tools">
-          <g transform="translate(4,760)">
+          <g transform="translate(4,812)">
             <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
               <g transform="translate(4 4)" fill="none" fill-rule="evenodd">
                 <path d="M39 15h.96l4.038 3-.02-3H45a2 2 0 002-2V3a2 2 0 00-2-2H31a2 2 0 00-2 2v4.035" stroke="#79B8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -442,46 +473,15 @@
               </g>
             </svg>
           </g>
-          <text x="52" y="776" font-size="14" fill="#58A6FF">
+          <text x="52" y="828" font-size="14" fill="#58A6FF">
             Maintainer
           </text>
-          <rect x="163" y="764" width="23" height="16" rx="8" ry="8" fill="#58A6FF" fill-opacity="0.15" stroke="#58A6FF"/>
-          <text x="175" y="775" font-size="10" fill="#58A6FF" text-anchor="middle">
+          <rect x="163" y="816" width="23" height="16" rx="8" ry="8" fill="#58A6FF" fill-opacity="0.15" stroke="#58A6FF"/>
+          <text x="175" y="827" font-size="10" fill="#58A6FF" text-anchor="middle">
             37
           </text>
-          <text x="52" y="790" font-size="12" fill="#666666">
-            Most popular repository has 37 stars
-          </text>
-        </g>
-        <g class="achievement x" data-rank="X" data-icon="repo-forked">
-          <g transform="translate(4,812)">
-            <svg viewBox="0 0 60 60" width="44" height="44" aria-hidden="true">
-              <g stroke-width="2" fill="none" fill-rule="evenodd">
-                <path d="M37.303 21.591a5.84 5.84 0 00-1.877-1.177 6.138 6.138 0 00-4.432 0 5.822 5.822 0 00-1.879 1.177L28 22.638l-1.115-1.047c-1.086-1.018-2.559-1.59-4.094-1.59-1.536 0-3.008.572-4.094 1.59-1.086 1.02-1.696 2.4-1.696 3.84 0 1.441.61 2.823 1.696 3.841l1.115 1.046L28 38l8.189-7.682 1.115-1.046a5.422 5.422 0 001.256-1.761 5.126 5.126 0 000-4.157 5.426 5.426 0 00-1.256-1.763z" stroke="#7A7A7A" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M15.967 42.705A18.922 18.922 0 0028 47a18.92 18.92 0 0011.076-3.56m-.032-30.902A18.914 18.914 0 0028 9c-4.09 0-7.876 1.292-10.976 3.49" stroke="#B0B0B0" stroke-linecap="round"/>
-                <g transform="translate(7 10)" stroke="#7A7A7A">
-                  <path d="M6 0v7c0 2.21-1.343 3-3 3s-3-.79-3-3V0" stroke-linecap="round" stroke-linejoin="round"/>
-                  <path stroke-linecap="round" d="M3 0v19.675"/>
-                  <rect stroke-linejoin="round" x="1" y="20" width="4" height="16" rx="2"/>
-                </g>
-                <g transform="translate(43 10)" stroke="#7A7A7A">
-                  <path stroke-linecap="round" d="M2 15.968v3.674"/>
-                  <path d="M4 15.642H0L.014 4.045A4.05 4.05 0 014.028 0L4 15.642z" stroke-linecap="round" stroke-linejoin="round"/>
-                  <rect stroke-linejoin="round" y="19.968" width="4" height="16" rx="2"/>
-                </g>
-                <path d="M41.364 8.062A23.888 23.888 0 0028 4a23.89 23.89 0 00-11.95 3.182M4.75 22.021A24.045 24.045 0 004 28c0 1.723.182 3.404.527 5.024m10.195 14.971A23.888 23.888 0 0028 52c4.893 0 9.444-1.464 13.239-3.979m9-10.98A23.932 23.932 0 0052 28c0-2.792-.477-5.472-1.353-7.964" stroke="#B0B0B0" stroke-linecap="round"/>
-              </g>
-            </svg>
-          </g>
-          <text x="52" y="828" font-size="14" fill="#666666">
-            Forker
-          </text>
-          <rect x="138" y="816" width="16" height="16" rx="8" ry="8" fill="#B0B0B0" fill-opacity="0.15" stroke="#666666"/>
-          <text x="147" y="827" font-size="10" fill="#666666" text-anchor="middle">
-            0
-          </text>
           <text x="52" y="842" font-size="12" fill="#666666">
-            Forked 0 public repositories
+            Most popular repository has 37 stars
           </text>
         </g>
         <g class="achievement x" data-rank="X" data-icon="package">

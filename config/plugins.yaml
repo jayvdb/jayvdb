@@ -1,0 +1,61 @@
+---
+user: jayvdb
+output_action: none
+notice_releases: false
+output_dir: .
+filename: README.md
+markdown: TEMPLATE.md
+template: classic
+config_output: markdown
+config_timezone: Etc/UTC
+plugins_errors_fatal: true
+base_indepth: true
+repositories_skipped:
+  - jayvdb/jayvdb.github.io
+  - jayvdb/wyam-test
+  - jayvdb/pywikibot-osx-wheels
+  - jayvdb/pe-id-en
+  - jayvdb/emplace-data
+  - jayvdb/my-ci-test
+plugin_achievements: true
+plugin_achievements_threshold: X
+plugin_achievements_limit: 0
+plugin_achievements_display: detailed
+plugin_calendar: true
+plugin_calendar_limit: 4
+plugin_habits: true
+plugin_habits_days: 14
+plugin_habits_facts: true
+plugin_habits_charts: true
+plugin_habits_from: 200
+plugin_isocalendar: true
+plugin_isocalendar_duration: half-year
+plugin_languages: true
+plugin_languages_other: true
+plugin_languages_sections: most-used, recently-used
+plugin_languages_categories: data, markup, programming, prose
+plugin_languages_details: bytes-size, percentage
+plugin_languages_limit: 8
+plugin_languages_threshold: 0%
+plugin_languages_recent_categories: programming
+plugin_languages_recent_days: 30
+plugin_languages_recent_load: 300
+plugin_notable: true
+plugin_notable_repositories: true
+plugin_notable_from: all
+plugin_notable_filter: stars:>50
+plugin_notable_indepth: true
+plugin_notable_limit: 0
+plugin_notable_skipped:
+  - franklin-ai/*
+plugin_notable_types: commit, issue, pull_request
+plugin_reactions: true
+plugin_reactions_display: absolute
+plugin_reactions_ignored: github-actions[bot], dependabot[bot], dependabot-preview[bot]
+plugin_reactions_limit: 100
+plugin_reactions_limit_issues: 100
+plugin_reactions_details: count, percentage
+plugin_stargazers: true
+plugin_stargazers_charts_type: classic
+plugin_stargazers_days: 0
+plugin_stargazers_worldmap: true
